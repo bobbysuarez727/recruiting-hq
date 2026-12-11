@@ -66,7 +66,7 @@ nav a[aria-current]{color:var(--ink);border-color:var(--red)}
  <div class="next" id="nextGame" hidden></div>
 </div></header>
 <nav aria-label="Sections"><div class="wrap">
- <a href="#today">Today</a><a href="#board">Prospects</a><a href="#former">Former Recruits</a><a href="#games">Bradley games</a><a href="#itk">In the Know</a>
+ <a href="#today">Today</a><a href="#calendar">Calendar</a><a href="#board">Prospects</a><a href="#former">Former Recruits</a><a href="#games">Bradley games</a><a href="#itk">In the Know</a>
 </div></nav>
 <div class="wrap fresh mute" id="fresh">Loading the board…</div>
 
@@ -93,10 +93,10 @@ main{padding-bottom:64px}
  <div class="cols">
   <div>
    <div class="panel"><h2>On the floor today and tomorrow <a href="#calendar">Full calendar</a></h2><div id="tGames"></div></div>
-   <div id="tPerf" hidden></div>
+   <div class="panel"><h2>Best recent games <a href="#board">All prospects</a></h2><div id="tPerf"></div></div>
   </div>
   <div>
-   <div class="panel"><h2>Priority board <a href="#board">All prospects</a></h2><div id="tPri"></div></div>
+   <div id="tPri" hidden></div>
    <div id="tNotes" hidden></div>
    <div id="tNews" hidden></div>
   </div>
@@ -350,12 +350,15 @@ function renderToday(){
   const pri=all().filter(p=>p._tier==='Priority');
   $('#todaySub').textContent=`${pri.length} priority prospects · ${all().filter(p=>p._tier!=='Closed').length} on the board`;
   $('#tPri').innerHTML=pri.map(p=>`<div class="row">${avatar(p.id,p.name,'','background:var(--red);color:#fff')}<div><button class="who" data-p="${esc(p.id)}">${esc(p.name)}</button>${p._staff?`<span class="own">${esc(p._staff)}</span>`:''}<div class="xs mute">${esc([p.pos,p.board,p.team].filter(Boolean).join(' · '))}</div><div class="xs">${esc(lastLine(p).slice(0,140))}</div></div></div>`).join('')||'<div class="empty">No priority prospects yet.</div>';
-  // performances: HS/intl game stats and former players, last 7 days
+  // performances: HS/intl game stats and former players, last 7 days (TOP>0: best TOP games, last 14 days)
+  const TOP=10, WIN=TOP?-14:-7;
+  const gs=t=>{t=String(t||'');const n=k=>{const m=t.match(new RegExp('(\\d+)\\s*'+k));return m?+m[1]:0};return n('PTS')+n('REB')+n('AST')+n('STL')+n('BLK')};
   const perf=[];
-  for(const p of all())for(const g of p.games||[]){const d=textDate(g.text);if(d&&dayDiff(d)>=-7&&dayDiff(d)<=0)perf.push({d,html:`<button class="who" data-p="${esc(p.id)}">${esc(p.name)}</button> <span class="tag">${esc(p.board)}</span><div class="xs">${esc(g.text)} ${A(g.url,'Box ↗')}</div>`})}
-  for(const p of all()){const d=textDate(p.last);if(d&&dayDiff(d)>=-7&&dayDiff(d)<=0)perf.push({d,html:`<button class="who" data-p="${esc(p.id)}">${esc(p.name)}</button> <span class="tag">${esc(p.board)}</span><div class="xs">${esc(p.last)}</div>`})}
-  for(const f of D.former.players){const l=f.last;if(l&&l.label&&dayDiff(l.label)>=-3&&dayDiff(l.label)<=0)perf.push({d:l.label,html:`<b>${esc(f.name)}</b> <span class="tag red">Former · ${esc(f.school)}</span><div class="xs">${esc(l.matchup)} · ${esc(l.line)} · ${esc(l.secondary)} ${A(l.url,'Box ↗')}</div>`})}
+  for(const p of all())for(const g of p.games||[]){const d=textDate(g.text);if(d&&dayDiff(d)>=WIN&&dayDiff(d)<=0)perf.push({d,s:gs(g.text),html:`<button class="who" data-p="${esc(p.id)}">${esc(p.name)}</button> <span class="tag">${esc(p.board)}</span><div class="xs">${esc(g.text)} ${A(g.url,'Box ↗')}</div>`})}
+  for(const p of all()){const d=textDate(p.last);if(d&&dayDiff(d)>=WIN&&dayDiff(d)<=0)perf.push({d,s:gs(p.last),html:`<button class="who" data-p="${esc(p.id)}">${esc(p.name)}</button> <span class="tag">${esc(p.board)}</span><div class="xs">${esc(p.last)}</div>`})}
+  for(const f of D.former.players){const l=f.last;if(l&&l.label&&dayDiff(l.label)>=(TOP?WIN:-3)&&dayDiff(l.label)<=0)perf.push({d:l.label,s:gs(l.line+' '+l.secondary),html:`<b>${esc(f.name)}</b> <span class="tag red">Former · ${esc(f.school)}</span><div class="xs">${esc(l.matchup)} · ${esc(l.line)} · ${esc(l.secondary)} ${A(l.url,'Box ↗')}</div>`})}
   perf.sort((a,b)=>b.d.localeCompare(a.d));
+  if(TOP){perf.sort((a,b)=>b.s-a.s);perf.length=Math.min(perf.length,TOP)}
   $('#tPerf').innerHTML=perf.map(x=>`<div class="row"><div class="when">${esc(fmtD(x.d,{month:'short',day:'numeric'}))}</div><div>${x.html}</div></div>`).join('')||'<div class="empty">No new box scores in the last week. The daily refresh adds them as they post.</div>';
   const notes=[...S.notes].sort((a,b)=>(b.at||'').localeCompare(a.at||'')).slice(0,6);
   $('#tNotes').innerHTML=notes.map(n=>{const p=byId(n.pid);return `<div class="row"><div style="flex:1"><button class="who" data-p="${esc(n.pid)}">${esc(p?p.name:'Prospect')}</button><div class="sm">${esc(n.text)}</div><div class="xs mute">${esc(S.names[n.by]||'Staff')} · ${esc(n.at?new Date(n.at).toLocaleDateString('en-US',{month:'short',day:'numeric'}):'')}</div></div></div>`}).join('')||`<div class="empty">${S.db?'No staff notes yet. Open any prospect to add one.':'Notes appear once staff edits connect.'}</div>`;
