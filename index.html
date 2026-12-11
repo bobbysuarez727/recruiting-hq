@@ -563,6 +563,12 @@ async function openPdf(url,title){
     }
   }catch(err){if(tok===pdfTok)box.innerHTML='<div class="empty">This report could not be shown. Try again in a moment.</div>'}
 }
+$('#pdfDl').addEventListener('click',async e=>{
+  let dls=null;try{dls=window.claude&&await Promise.race([claude.use('downloads'),new Promise(r=>setTimeout(()=>r(null),1500))])}catch{}
+  if(!dls)return; // own website: the plain link opens the PDF full screen / downloads it
+  e.preventDefault();const a=e.currentTarget;
+  try{toast('Preparing download…');const blob=await (await fetch(a.href)).blob();await dls.save({filename:a.getAttribute('download')||'Report.pdf',data:blob});toast('Saved')}catch(err){toast('Download was not saved')}
+});
 pdfv.addEventListener('click',e=>{if(e.target===pdfv||e.target.closest('.x')){pdfTok++;pdfv.close()}});
 document.addEventListener('click',e=>{const b=e.target.closest('.pdfb');if(b){e.preventDefault();openPdf(b.dataset.pdf,b.dataset.t)}});
 
