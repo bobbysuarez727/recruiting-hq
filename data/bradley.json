@@ -1,0 +1,243 @@
+{
+"season": "2026-27",
+"games": [
+{
+"date": "2026-11-07",
+"opp": "Pacific",
+"home": true,
+"pre": true,
+"post": true,
+"roundup": false
+},
+{
+"date": "2026-11-10",
+"opp": "Davidson",
+"home": false,
+"pre": true,
+"post": true,
+"roundup": false
+},
+{
+"date": "2026-11-12",
+"opp": "Coppin State",
+"home": true,
+"pre": true,
+"post": true,
+"roundup": false
+},
+{
+"date": "2026-11-14",
+"opp": "George Mason",
+"home": true,
+"pre": true,
+"post": true,
+"roundup": false
+},
+{
+"date": "2026-11-18",
+"opp": "Purdue Fort Wayne",
+"home": true,
+"pre": true,
+"post": true,
+"roundup": true
+},
+{
+"date": "2026-11-21",
+"opp": "Pacific",
+"home": false,
+"pre": true,
+"post": true,
+"roundup": false
+},
+{
+"date": "2026-11-28",
+"opp": "Chicago State",
+"home": true,
+"pre": true,
+"post": false,
+"roundup": false
+},
+{
+"date": "2026-12-04",
+"opp": "North Texas",
+"home": false,
+"pre": false,
+"post": true,
+"roundup": false
+},
+{
+"date": "2026-12-08",
+"opp": "Green Bay",
+"home": true,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2026-12-18",
+"opp": "Belmont",
+"home": true,
+"pre": false,
+"post": false,
+"time": "7:00 PM",
+"site": "Peoria, Ill.",
+"roundup": false
+},
+{
+"date": "2026-12-21",
+"opp": "UNI",
+"home": false,
+"pre": false,
+"post": false,
+"time": "6:00 PM",
+"site": "Cedar Falls, Iowa",
+"roundup": false
+},
+{
+"date": "2026-12-29",
+"opp": "Valparaiso",
+"home": true,
+"pre": false,
+"post": false,
+"time": "8:00 PM",
+"site": "Peoria, Ill.",
+"roundup": false
+},
+{
+"date": "2027-01-04",
+"opp": "Murray State",
+"home": true,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2027-01-09",
+"opp": "Southern Illinois",
+"home": false,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2027-01-12",
+"opp": "Indiana State",
+"home": false,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2027-01-16",
+"opp": "Drake",
+"home": true,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2027-01-19",
+"opp": "UIC",
+"home": false,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2027-01-21",
+"opp": "Evansville",
+"home": true,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2027-01-24",
+"opp": "Illinois State",
+"home": true,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2027-01-27",
+"opp": "Murray State",
+"home": false,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2027-02-03",
+"opp": "Evansville",
+"home": false,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2027-02-06",
+"opp": "UIC",
+"home": true,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2027-02-09",
+"opp": "Belmont",
+"home": false,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2027-02-12",
+"opp": "Drake",
+"home": false,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2027-02-15",
+"opp": "UNI",
+"home": true,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2027-02-18",
+"opp": "Valparaiso",
+"home": false,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2027-02-21",
+"opp": "Southern Illinois",
+"home": true,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2027-02-24",
+"opp": "Indiana State",
+"home": true,
+"pre": false,
+"post": false,
+"roundup": false
+},
+{
+"date": "2027-02-28",
+"opp": "Illinois State",
+"home": false,
+"pre": false,
+"post": false,
+"roundup": false
+}
+]
+}

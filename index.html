@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Recruiting HQ</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<link rel="icon" href="brand/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Recruiting HQ">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#a50f18">
+<meta name="claude:search" content="A read-only overview for a college basketball program: today's priority prospects and games, a transfer stats watchlist, former recruits' current stats, and the team's schedule with postgame and pregame reports. Red-and-white scouting style.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a working staff tool, crisp and quick, like a coach's clipboard
+   IDEA: the scouting board in the staff room: tiered cards, owner initials, tonight's games
+   PICTURE: the board itself, under a red scoreboard band that carries the next Bradley game
+   COLOUR and TYPE: Bradley red, white, ink; Barlow Condensed headings, Barlow text
+   LAYOUT: sticky red band + tab row, one view at a time, cards that reflow to one column */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121315);--card:light-dark(#fff,#1a1b1e);--soft:light-dark(#f4f4f5,#202125);--line:light-dark(#e3e3e6,#2e3035);--ink:light-dark(#16181d,#f1f1f3);--mute:light-dark(#62646c,#a3a5ad);--red:light-dark(#b3121c,#e0333d);--redbg:light-dark(#fbeaeb,#3a1518);--band:#a50f18;--amber:light-dark(#8a5a00,#f0b54a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:30px}h3{font-size:21px}
+a{color:var(--red)}button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,14px)}
+.mute{color:var(--mute)}.sm{font-size:14px}.xs{font-size:13px}
+.btn{min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);cursor:pointer;font-weight:600}
+.btn:hover{border-color:var(--red)}.btn.pri{background:var(--red);border-color:var(--red);color:#fff}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+input,select,textarea{min-height:42px;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:6px 10px;font-size:16px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<style>#dlg .ctl{display:none}</style>
+</head>
+<body>
+<style>
+.top{background:var(--band);color:#fff}
+.top{padding-top:env(safe-area-inset-top)}
+.top .wrap{display:flex;gap:16px 28px;align-items:center;flex-wrap:wrap;padding-top:18px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand .badge{background:#fff;border-radius:12px;padding:6px 12px;display:flex;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.brand img{height:54px;width:auto;display:block}
+.brand b{font:700 26px/1 "Barlow Condensed",sans-serif;display:block}
+.brand span{font-size:14px;opacity:.85}
+@media(max-width:600px){.brand img{height:42px}.brand b{font-size:22px}}
+.next{margin-left:auto;display:flex;gap:14px;align-items:center;background:rgba(0,0,0,.18);border-radius:12px;padding:10px 16px}
+.next .d{font:700 34px/1 "Barlow Condensed",sans-serif;text-align:center}.next .d small{display:block;font-size:13px;font-family:Barlow,sans-serif;font-weight:600;opacity:.85}
+.next .t{font-size:15px;line-height:1.35}.next .t b{font:700 22px/1.1 "Barlow Condensed",sans-serif;display:block}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:13px 12px 11px;text-decoration:none;color:var(--mute);font-weight:600;border-bottom:3px solid transparent;white-space:nowrap}
+nav a[aria-current]{color:var(--ink);border-color:var(--red)}
+.fresh{font-size:13px;padding:8px 0;display:flex;gap:6px 16px;flex-wrap:wrap}
+</style>
+<header class="top"><div class="wrap">
+ <div class="brand"><span class="badge"><img src="brand/logo.png" alt="Bradley Basketball"></span><div><b>RECRUITING HQ</b><span>Men's basketball</span></div></div>
+ <div class="next" id="nextGame" hidden></div>
+</div></header>
+<nav aria-label="Sections"><div class="wrap">
+ <a href="#today">Today</a><a href="#board">Prospects</a><a href="#itk">In the Know</a><a href="#former">Former Recruits</a><a href="#games">Bradley games</a>
+</div></nav>
+<div class="wrap fresh mute" id="fresh">Loading the board…</div>
+
+<style>
+main{padding-bottom:64px}
+.view{display:none}.view.on{display:block}
+.head{display:flex;gap:12px;align-items:end;flex-wrap:wrap;margin:10px 0 16px}.head h1{font-size:44px}.head .act{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+.panel{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:16px 18px;margin-bottom:22px}
+.panel>h2{font-size:24px;margin-bottom:10px;display:flex;gap:8px;align-items:baseline}.panel>h2 a{margin-left:auto;font:600 14px Barlow,sans-serif}
+.row{display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line);align-items:flex-start}.row:first-of-type{border-top:0}
+.when{flex:none;width:96px;font:700 20px/1.05 "Barlow Condensed",sans-serif}.when small{display:block;font:500 13px Barlow,sans-serif;color:var(--mute)}
+.who{font-weight:600;cursor:pointer;background:none;border:0;padding:0;text-align:left;color:var(--ink)}.who:hover{color:var(--red);text-decoration:underline}
+.empty{padding:16px;border:1px dashed var(--line);border-radius:10px;color:var(--mute);text-align:center}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:99px;background:var(--soft);color:var(--mute);white-space:nowrap}
+.tag.pri{background:var(--red);color:#fff}.tag.red{background:var(--redbg);color:var(--red)}.tag.warn{color:var(--amber)}
+.row.wrapm{flex-wrap:wrap}@media(max-width:600px){.row.wrapm .when{width:100%}}
+.bradley{background:var(--redbg);border-radius:10px;padding:10px 12px}
+</style>
+<main class="wrap">
+<section class="view" id="v-today">
+ <div class="head"><h1 id="todayTitle">Today</h1><span class="mute" id="todaySub"></span></div>
+ <div class="cols">
+  <div>
+   <div class="panel"><h2>On the floor today and tomorrow </h2><div id="tGames"></div></div>
+   <div class="panel"><h2>Recent performances</h2><div id="tPerf"></div></div>
+  </div>
+  <div>
+   <div class="panel"><h2>Priority board <a href="#board">All prospects</a></h2><div id="tPri"></div></div>
+   <div id="tNotes" hidden></div>
+   <div class="panel"><h2>News and offers</h2><div id="tNews"></div></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
+.filters input[type=search]{flex:1 1 220px}
+.seg{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;flex-wrap:wrap}
+.seg button{border:0;background:var(--card);padding:0 12px;min-height:40px;cursor:pointer;font-weight:600;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lane{background:var(--soft);border-radius:14px;padding:10px 12px 4px;margin-bottom:16px}
+.lane .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:8px;align-items:start}
+.lane>h3{display:flex;justify-content:space-between;padding:4px 6px 8px}.lane>h3 span{font:600 14px Barlow,sans-serif;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px;font:inherit;color:inherit;cursor:pointer;display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 10px;text-align:left;width:100%}
+.card:hover{border-color:var(--red)}
+.av{width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:700 18px "Barlow Condensed",sans-serif;grid-row:span 2;overflow:hidden;flex:none}
+.av img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.av.sm{width:40px;height:40px;font-size:15px}
+.av.lg{width:84px;height:84px;font-size:30px;border:3px solid #fff}
+.lane.pri .av{background:var(--red);color:#fff}
+.card b{font-size:16px;line-height:1.2}.card .sub{font-size:13px;color:var(--mute);line-height:1.3}
+.card .line{grid-column:1/-1;font-size:13px;line-height:1.35;border-top:1px solid var(--line);padding-top:6px;margin-top:4px}
+.own{font:700 12px Barlow,sans-serif;border:1px solid var(--line);border-radius:5px;padding:0 5px;margin-left:4px;color:var(--mute)}
+</style>
+<section class="view" id="v-board">
+ <div class="head"><h1>Prospect board</h1><span class="mute" id="bCount"></span><div class="act"><button class="btn" id="bulkBtn" hidden>Add photos</button><button class="btn pri" id="addBtn" hidden>Add prospect</button><input type="file" id="bulkFile" accept="image/*" multiple hidden><input type="file" id="oneFile" accept="image/*" hidden></div></div>
+ <div class="filters">
+  <input type="search" id="bQ" placeholder="Search name, school or note" aria-label="Search prospects">
+  <div class="seg" id="bLevel" role="group" aria-label="Level" hidden></div>
+  <select id="bPos" aria-label="Position"><option value="">All positions</option><option>Guards</option><option>Wings</option><option>Forwards</option><option>Bigs</option><option>Other</option></select>
+  <select id="bStaff" aria-label="Staff owner"><option value="">Any staff</option></select>
+  <label class="sm"><input type="checkbox" id="bClosed" style="min-height:auto"> Show closed</label>
+ </div>
+ <div class="tiers" id="bLanes"></div>
+</section>
+
+<style>
+.day{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.day>h3{font-size:26px}.day>h3 small{display:block;font:500 14px Barlow,sans-serif;color:var(--mute)}
+.day.today>h3{color:var(--red)}
+@media(max-width:600px){.day{grid-template-columns:minmax(0,1fr);gap:6px}}
+.ev{display:flex;gap:12px;padding:8px 0;align-items:baseline}.ev+.ev{border-top:1px dashed var(--line)}
+.ev .tm{flex:none;width:72px;font-weight:600;white-space:nowrap;font-size:15px}
+</style>
+<section class="view" id="v-calendar">
+ <div class="head"><h1>Calendar</h1><span class="mute">Bradley games and every prospect's team games, next three weeks</span></div>
+ <div class="filters">
+  <div class="seg" id="cLevel" role="group" aria-label="Level"></div>
+  <select id="cTier" aria-label="Tier"><option value="">All tiers</option><option>Priority</option><option>Evaluating</option><option>Watch list</option></select>
+  <select id="cStaff" aria-label="Staff owner"><option value="">Any staff</option></select>
+ </div>
+ <p class="xs mute">Times are as each source lists them. A team game does not confirm the player is in uniform.</p>
+ <div id="cDays"></div>
+</section>
+
+<style>
+table{border-collapse:collapse;width:100%}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600;white-space:nowrap}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+th button{all:unset;cursor:pointer}th button:focus-visible{outline:2px solid var(--red)}
+tr.done td{color:var(--mute)}
+.rep{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.up{font-size:13px;color:var(--red);cursor:pointer;text-decoration:underline;background:none;border:0;padding:0}
+</style>
+<section class="view" id="v-games">
+ <div class="head"><h1>Bradley games</h1><span class="mute" id="gSub"></span></div>
+ <div class="panel" style="margin-bottom:22px">
+  <h2>Full season <span class="sm mute" style="font:500 14px Barlow,sans-serif">· every Division I game combined · updates after each game</span></h2>
+  <div class="grid3" id="fullCards"></div>
+ </div>
+ <div class="panel" style="margin-bottom:22px">
+  <h2>Non-conference report <span class="sm mute" style="font:500 14px Barlow,sans-serif" id="ncSub"></span></h2>
+  <div class="grid3" id="gSeason"></div>
+  <h3 style="margin:16px 0 8px;font-size:17px">Game-by-game postgame reports</h3>
+  <div class="rep" id="ncGames"></div>
+ </div>
+ <div class="panel" style="margin-bottom:22px">
+  <h2>MVC report <span class="sm mute" style="font:500 14px Barlow,sans-serif" id="mvcSub"></span></h2>
+  <div class="grid3" id="mvcCards"></div>
+  <h3 style="margin:16px 0 8px;font-size:17px">Game-by-game reports</h3>
+  <div class="rep" id="mvcGames"></div>
+ </div>
+ <div class="panel scroll"><table class="stack" id="gTable"><thead><tr><th>Date</th><th>Opponent</th><th>Time and site</th><th>Pregame scout</th><th>Postgame report</th></tr></thead><tbody></tbody></table></div>
+ <p class="sm mute" id="gNote"></p>
+ <input type="file" id="gFile" accept="application/pdf" hidden>
+</section>
+
+<section class="view" id="v-itk">
+ <div class="head"><h1>In the Know stats</h1><span class="mute" id="iSub"></span><div class="act"><button class="btn bulkAlt" hidden>Add photos</button></div></div>
+ <div class="filters">
+  <input type="search" id="iQ" placeholder="Search player or school" aria-label="Search">
+  <div class="seg" id="iDiv" role="group" aria-label="Division"></div>
+  <select id="iConf" aria-label="Conference"><option value="">All conferences</option></select>
+  <select id="iPos" aria-label="Position"><option value="">All positions</option><option>Guards</option><option>Forwards</option><option>Centers</option></select>
+ </div>
+ <div class="panel scroll" style="padding:4px 8px"><table class="stack" id="iTable"><thead><tr><th><button data-k="name">Player</button></th><th>Level</th><th>Class</th><th class="n"><button data-k="ppg">PPG</button></th><th class="n"><button data-k="rpg">RPG</button></th><th class="n"><button data-k="apg">APG</button></th><th class="n"><button data-k="gp">GP</button></th><th>Notes and sources</th></tr></thead><tbody></tbody></table></div>
+ <h2 style="margin:24px 0 12px">Weekly honors</h2>
+ <div class="grid3" id="iHon"></div>
+</section>
+
+<style>
+.grid3{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.fp{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.fp .avg{display:flex;gap:18px;margin:10px 0 4px}.fp .avg div{font:700 30px/1 "Barlow Condensed",sans-serif}.fp .avg span{display:block;font:600 12px Barlow,sans-serif;color:var(--mute)}
+.fp .lg{background:var(--soft);border-radius:10px;padding:8px 10px;margin-top:10px;font-size:14px}
+.fp.hot{border-color:var(--red)}
+details summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--red);margin-top:8px}
+</style>
+<section class="view" id="v-former">
+ <div class="head"><h1>Former Recruits</h1><span class="mute" id="fSub"></span><div class="act"><button class="btn bulkAlt" hidden>Add photos</button><div class="seg" id="fSort" role="group" aria-label="Sort"></div></div></div>
+ <div class="grid3" id="fGrid"></div>
+</section>
+
+<style>
+.ag{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px 0;border-top:1px solid var(--line);align-items:center}
+.ag .ph{font-variant-numeric:tabular-nums;white-space:nowrap}
+.ag .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.ag .acts a,.ag .acts button{font-size:14px;min-height:36px;display:inline-flex;align-items:center;text-decoration:none}
+</style>
+<section class="view" id="v-agents">
+ <div class="head"><h1>Agent contacts</h1><span class="mute" id="aSub"></span></div>
+ <div class="filters"><input type="search" id="aQ" placeholder="Search name or agency" aria-label="Search contacts"></div>
+ <div class="panel" id="aList"></div>
+</section>
+</main>
+
+<style>
+dialog{border:0;border-radius:16px;padding:0;width:min(760px,96vw);max-height:92vh;background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(10,10,12,.55)}
+.dh{background:var(--band);color:#fff;padding:18px 20px;display:flex;gap:14px;align-items:center;position:sticky;top:0;z-index:1}
+.dh h2{font-size:34px}.dh .x{margin-left:auto;background:rgba(0,0,0,.2);border:0;color:#fff;width:44px;height:44px;border-radius:50%;font-size:22px;cursor:pointer}
+.db{padding:16px 20px 22px}
+.db h4{font:700 18px "Barlow Condensed",sans-serif;margin:18px 0 6px;color:var(--red)}
+.kv{display:grid;grid-template-columns:130px minmax(0,1fr);gap:6px 12px;font-size:15px}.kv dt{color:var(--mute);font-size:14px}.kv dd{margin:0}
+@media(max-width:600px){.kv{grid-template-columns:minmax(0,1fr)}.kv dd{margin-bottom:6px}}
+.ctl{display:flex;gap:10px;flex-wrap:wrap;background:var(--soft);border-radius:10px;padding:10px;margin-top:6px}
+.ctl label{display:flex;flex-direction:column;font-size:13px;color:var(--mute);gap:2px}
+.links{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+ul.plain{list-style:none;padding:0;margin:0}ul.plain li{padding:5px 0;border-top:1px solid var(--line);font-size:14px}ul.plain li:first-child{border-top:0}
+.note{background:var(--soft);border-radius:10px;padding:10px 12px;margin-top:8px;font-size:15px}.note .xs{margin-top:4px}
+textarea{width:100%;min-height:80px;resize:vertical}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.form label{display:flex;flex-direction:column;font-size:13px;color:var(--mute);gap:3px}.form .full{grid-column:1/-1}
+@media(max-width:560px){.form{grid-template-columns:minmax(0,1fr)}}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:600;z-index:20}
+</style>
+<dialog id="dlg" aria-labelledby="dlgName"></dialog>
+<style>
+#pdfv{width:min(1100px,98vw);max-height:96vh;height:96vh;display:none;flex-direction:column}
+#pdfv[open]{display:flex}
+#pdfv .dh h2{font-size:22px}
+#pdfPages{flex:1;overflow:auto;background:#3a3d40;padding:12px;display:flex;flex-direction:column;align-items:center;gap:12px}
+#pdfPages canvas{width:100%;max-width:1060px;height:auto;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.4)}
+#pdfPages .empty{color:#ddd;border-color:#777}
+</style>
+<dialog id="pdfv" aria-labelledby="pdfTitle"><div class="dh"><h2 id="pdfTitle">Report</h2><span class="sm" id="pdfInfo" style="opacity:.85"></span><button class="x" aria-label="Close">×</button></div><div id="pdfPages"></div></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https:\/\//.test(u||'')?u:'';
+const A=(u,t)=>safe(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:'';
+const TIERS=['Priority','Evaluating','Watch list','Closed'];
+const pad=n=>String(n).padStart(2,'0');
+const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const NOW=new Date(), TODAY=iso(NOW), TOM=iso(new Date(NOW.getFullYear(),NOW.getMonth(),NOW.getDate()+1));
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const dayDiff=s=>Math.round((pd(s)-pd(TODAY))/864e5);
+const fmtD=(s,o={weekday:'short',month:'short',day:'numeric'})=>pd(s).toLocaleDateString('en-US',o);
+const SEASON_Y=NOW.getMonth()>=6?NOW.getFullYear():NOW.getFullYear()-1;
+const MON={jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12};
+function textDate(t){
+  if(!t)return '';let m=t.match(/(\d{4})-(\d{2})-(\d{2})/);if(m)return m[0];
+  m=t.match(/\b(Jan|Feb|Mar|Apr|Oct|Nov|Dec)[a-z]*\.? (\d{1,2})\b/);
+  if(m){const mo=MON[m[1].toLowerCase()];return `${mo>=7?SEASON_Y:SEASON_Y+1}-${pad(mo)}-${pad(m[2])}`}return '';
+}
+const tkey=e=>{if(e.bradley)return -1;const m=(e.time||'').match(/(\d{1,2})(?::(\d{2}))?\s*([ap])/i);if(!m)return 9999;let h=+m[1]%12;if(/p/i.test(m[3]))h+=12;return h*60+(+m[2]||0)};
+const textTime=t=>{const m=(t||'').match(/\b(\d{1,2}(?::\d{2})?\s*(?:a\.m\.|p\.m\.|am|pm|AM|PM))/);return m?m[1].replace(/\s+/,' '):(/\bTBA|TBD\b/.test(t||'')?'TBA':'')};
+function posGroup(p){const s=(p.pos||'').toUpperCase();if(!s)return 'Other';if(/\bC\b|CENTER/.test(s))return 'Bigs';if(/G\/F|W\/F|WING|SF/.test(s))return 'Wings';if(/^(PG|SG|CG|G|GUARD)$/.test(s))return 'Guards';if(/PF|\bF\b|FORWARD/.test(s))return 'Forwards';return 'Other'}
+const initials=n=>n.split(/\s+/).filter(Boolean).map(w=>w[0]).slice(0,2).join('').toUpperCase();
+const slug=n=>n.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const fkey=f=>'f-'+slug(f.name);
+const kkey=p=>('k-'+slug(p.name+' '+p.school)).slice(0,120);
+function avatar(key,name,cls='',style=''){const ph=S.photos[key];const src=ph&&/^[\w-]+$/.test(ph.id)?'/_blob/'+ph.id:(/^photos\/[\w-]+\.jpg$/.test(D.photos[key]||'')?D.photos[key]:'');return `<span class="av ${cls}" ${style?`style="${style}"`:''}>${src?`<img src="${esc(src)}" alt="${esc(name)}" loading="lazy">`:esc(initials(name))}</span>`}
+function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>t.hidden=true,2600)}
+const ls={get(k,d){try{return JSON.parse(localStorage.getItem('hq.'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('hq.'+k,JSON.stringify(v))}catch{}}};
+
+const D={reports:{},photos:{},prospects:[],itk:{players:[],honors:[]},former:{players:[]},agents:[],bradley:{games:[]},updates:[],meta:{}};
+const S={edits:{},notes:[],added:[],reports:{},photos:{},db:null,user:null,assets:null,canWrite:null,names:{}};
+const F=Object.assign({bQ:'',bLevel:'All',bPos:'',bStaff:'',bClosed:false,cLevel:'All',cTier:'',cStaff:'',iQ:'',iDiv:'All',iConf:'',iPos:'',iSort:'ppg',iDir:-1,fSort:'Recent'},ls.get('filters',{}));
+const saveF=()=>ls.set('filters',F);
+
+/* ---------- merged prospects ---------- */
+function all(){
+  const base=D.prospects.map(p=>({...p}));
+  for(const a of S.added)base.push({...a,id:'a_'+a._id,added:true,evidence:[],upcoming:[],games:[]});
+  for(const p of base){const e=S.edits[p.id];p._tier=(e&&e.tier)||p.tier||'Evaluating';p._staff=e&&e.staff!=null?e.staff:(p.staff||'');p._pg=posGroup(p);p._notes=S.notes.filter(n=>n.pid===p.id)}
+  return base;
+}
+const byId=id=>all().find(p=>p.id===id);
+function lastLine(p){
+  if(p.games&&p.games.length)return p.games[0].text;
+  return p.last||p.season||'';
+}
+function events(){
+  const out=[],seen={};
+  for(const p of all()){
+    if(p._tier==='Closed')continue;
+    for(const u of p.upcoming||[]){
+      const k=u.date+'|'+u.text+'|'+(p.schedUrl||p.team);
+      if(seen[k]){seen[k].who.push(p);continue}
+      out.push(seen[k]={date:u.date,time:textTime(u.text),text:u.text,team:p.schedTeam||p.team,url:p.schedUrl,who:[p]});
+    }
+    if(!(p.upcoming||[]).length&&p.next){const d=textDate(p.next);if(d){
+      const ev=(p.evidence||[]).find(e=>/schedule/i.test(e.label));
+      const k=d+'|'+p.team+'|'+textTime(p.next);
+      if(seen[k]){seen[k].who.push(p);continue}
+      out.push(seen[k]={date:d,time:textTime(p.next),text:p.next.replace(/^2026–27 · /,''),team:p.team,url:ev?ev.url:p.teamUrl,who:[p]});
+    }}
+  }
+  return out;
+}
+const bradleyEvents=()=>D.bradley.games.map(g=>({date:g.date,time:g.time||'',bradley:g,text:(g.home?'vs. ':'at ')+g.opp+(g.site?' · '+g.site:'')}));
+
+/* ---------- header ---------- */
+function renderHeader(){
+  const n=D.bradley.games.filter(g=>g.date>=TODAY)[0];const el=$('#nextGame');
+  if(n){const dd=dayDiff(n.date);el.hidden=false;el.innerHTML=`<div class="d">${esc(fmtD(n.date,{month:'short'}).toUpperCase())}<br>${esc(pd(n.date).getDate())}<small>${dd===0?'Today':dd===1?'Tomorrow':'in '+dd+' days'}</small></div><div class="t">Next game<b>${n.home?'vs.':'at'} ${esc(n.opp)}</b>${esc([n.time,n.site].filter(Boolean).join(' · ')||'Time to be confirmed')}</div>`}
+  const m=D.meta;const up=m.updated?new Date(m.updated):null;
+  $('#fresh').innerHTML=`<span>Data refreshed ${up?esc(up.toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})):'—'} · ${esc(m.by||'')}</span>`;
+}
+
+/* ---------- today ---------- */
+function evRow(e){
+  const who=e.bradley?`<b>Bradley</b>`:e.who.map(p=>`<button class="who" data-p="${esc(p.id)}">${esc(p.name)}</button>`).join(' / ');
+  const tier=e.who&&e.who.some(p=>p._tier==='Priority')?' <span class="tag pri">Priority</span>':'';
+  return `<div class="ev ${e.bradley?'bradley':''}"><span class="tm">${esc(e.time||'—')}</span><div>${who}${tier}<div class="sm mute">${esc(e.team?e.team+' · ':'')}${esc(e.text)} ${e.url?A(e.url,'Schedule ↗'):''}</div></div></div>`;
+}
+function renderToday(){
+  $('#todayTitle').textContent=fmtD(TODAY,{weekday:'long',month:'long',day:'numeric'});
+  const ev=[...events(),...bradleyEvents()].filter(e=>e.date===TODAY||e.date===TOM);
+  const grp=[TODAY,TOM].map(d=>{const l=ev.filter(e=>e.date===d).sort((a,b)=>tkey(a)-tkey(b));return l.length?`<div class="row wrapm"><div class="when">${d===TODAY?'Today':'Tomorrow'}<small>${esc(fmtD(d,{month:'short',day:'numeric'}))}</small></div><div style="flex:1">${l.map(evRow).join('')}</div></div>`:''}).join('');
+  $('#tGames').innerHTML=grp||'<div class="empty">No prospect or Bradley games listed for today or tomorrow.</div>';
+  const pri=all().filter(p=>p._tier==='Priority');
+  $('#todaySub').textContent=`${pri.length} priority prospects · ${all().filter(p=>p._tier!=='Closed').length} on the board`;
+  $('#tPri').innerHTML=pri.map(p=>`<div class="row">${avatar(p.id,p.name,'','background:var(--red);color:#fff')}<div><button class="who" data-p="${esc(p.id)}">${esc(p.name)}</button>${p._staff?`<span class="own">${esc(p._staff)}</span>`:''}<div class="xs mute">${esc([p.pos,p.board,p.team].filter(Boolean).join(' · '))}</div><div class="xs">${esc(lastLine(p).slice(0,140))}</div></div></div>`).join('')||'<div class="empty">No priority prospects yet.</div>';
+  // performances: HS/intl game stats and former players, last 7 days
+  const perf=[];
+  for(const p of all())for(const g of p.games||[]){const d=textDate(g.text);if(d&&dayDiff(d)>=-7&&dayDiff(d)<=0)perf.push({d,html:`<button class="who" data-p="${esc(p.id)}">${esc(p.name)}</button> <span class="tag">${esc(p.board)}</span><div class="xs">${esc(g.text)} ${A(g.url,'Box ↗')}</div>`})}
+  for(const p of all()){const d=textDate(p.last);if(d&&dayDiff(d)>=-7&&dayDiff(d)<=0)perf.push({d,html:`<button class="who" data-p="${esc(p.id)}">${esc(p.name)}</button> <span class="tag">${esc(p.board)}</span><div class="xs">${esc(p.last)}</div>`})}
+  for(const f of D.former.players){const l=f.last;if(l&&l.label&&dayDiff(l.label)>=-3&&dayDiff(l.label)<=0)perf.push({d:l.label,html:`<b>${esc(f.name)}</b> <span class="tag red">Former · ${esc(f.school)}</span><div class="xs">${esc(l.matchup)} · ${esc(l.line)} · ${esc(l.secondary)} ${A(l.url,'Box ↗')}</div>`})}
+  perf.sort((a,b)=>b.d.localeCompare(a.d));
+  $('#tPerf').innerHTML=perf.map(x=>`<div class="row"><div class="when">${esc(fmtD(x.d,{month:'short',day:'numeric'}))}</div><div>${x.html}</div></div>`).join('')||'<div class="empty">No new box scores in the last week. The daily refresh adds them as they post.</div>';
+  const notes=[...S.notes].sort((a,b)=>(b.at||'').localeCompare(a.at||'')).slice(0,6);
+  $('#tNotes').innerHTML=notes.map(n=>{const p=byId(n.pid);return `<div class="row"><div style="flex:1"><button class="who" data-p="${esc(n.pid)}">${esc(p?p.name:'Prospect')}</button><div class="sm">${esc(n.text)}</div><div class="xs mute">${esc(S.names[n.by]||'Staff')} · ${esc(n.at?new Date(n.at).toLocaleDateString('en-US',{month:'short',day:'numeric'}):'')}</div></div></div>`}).join('')||`<div class="empty">${S.db?'No staff notes yet. Open any prospect to add one.':'Notes appear once staff edits connect.'}</div>`;
+  const news=[...D.updates].sort((a,b)=>(b.date||'').localeCompare(a.date||'')).slice(0,8);
+  $('#tNews').innerHTML=news.map(u=>`<div class="row"><div class="when">${esc(u.date?fmtD(u.date,{month:'short',day:'numeric'}):'')}</div><div><b>${esc(u.player||'')}</b> <span class="tag">${esc(u.type||'Update')}</span><div class="xs">${esc(u.text)} ${A(u.url,'Source ↗')}</div></div></div>`).join('')||'<div class="empty">New offers, commitments and honors land here after each daily refresh.</div>';
+}
+
+/* ---------- board ---------- */
+function seg(el,opts,key,cb){el.innerHTML=opts.map(o=>`<button type="button" aria-pressed="${F[key]===o}">${esc(o)}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(!b)return;F[key]=b.textContent;saveF();seg(el,opts,key,cb);cb()}}
+function staffOpts(){const s=new Set();for(const p of all())if(p._staff)s.add(p._staff);return [...s].sort()}
+function fillStaff(sel,key){const v=F[key];sel.innerHTML='<option value="">Any staff</option>'+staffOpts().map(s=>`<option ${s===v?'selected':''}>${esc(s)}</option>`).join('')}
+function renderBoard(){
+  fillStaff($('#bStaff'),'bStaff');
+  const q=F.bQ.toLowerCase();
+  const list=all().filter(p=>(F.bLevel==='All'||p.board===F.bLevel)&&(!F.bPos||p._pg===F.bPos)&&(!F.bStaff||p._staff===F.bStaff)
+    &&(!q||[p.name,p.team,p.location,p.hometown,...p._notes.map(n=>n.text)].join(' ').toLowerCase().includes(q)));
+  const lanes=TIERS.filter(t=>t!=='Closed'||F.bClosed);
+    $('#bCount').textContent=`${list.filter(p=>p._tier!=='Closed').length} active`;
+  $('#bLanes').innerHTML=lanes.map(t=>{const l=list.filter(p=>p._tier===t).sort((a,b)=>a.name.localeCompare(b.name));
+    return `<div class="lane ${t==='Priority'?'pri':''}"><h3>${esc(t)}<span>${l.length}</span></h3><div class="cards">${l.map(card).join('')||'<div class="empty xs">Nobody here yet.</div>'}</div></div>`}).join('');
+}
+function card(p){
+  const stale=p.checked&&dayDiff(p.checked.slice(0,10))<-10;
+  return `<button class="card" data-p="${esc(p.id)}">${avatar(p.id,p.name)}<b>${esc(p.name)}${p._staff?`<span class="own">${esc(p._staff)}</span>`:''}</b><span class="sub">${esc([p.height,p.pos,p.board==='JUCO'?'JUCO':p.board==='International'?'Intl':'HS',p.classYear].filter(Boolean).join(' · '))}<br>${esc(p.team)}</span>${lastLine(p)?`<span class="line">${esc(lastLine(p).slice(0,120))}${stale?' <span class="tag warn">check stale</span>':''}</span>`:''}${p._notes.length?`<span class="line mute">${p._notes.length} staff note${p._notes.length>1?'s':''}</span>`:''}</button>`;
+}
+
+/* ---------- calendar ---------- */
+function renderCal(){
+  fillStaff($('#cStaff'),'cStaff');
+  const ev=events().filter(e=>{const w=e.who.filter(p=>(F.cLevel==='All'||p.board===F.cLevel)&&(!F.cTier||p._tier===F.cTier)&&(!F.cStaff||p._staff===F.cStaff));return w.length&&(e.who=w)});
+  const all2=[...ev,...bradleyEvents()].filter(e=>dayDiff(e.date)>=0&&dayDiff(e.date)<=21);
+  const days=[...new Set(all2.map(e=>e.date))].sort();
+  $('#cDays').innerHTML=days.map(d=>{const l=all2.filter(e=>e.date===d).sort((a,b)=>tkey(a)-tkey(b));
+    const dd=dayDiff(d);return `<div class="day ${dd===0?'today':''}"><h3>${esc(fmtD(d,{month:'short',day:'numeric'}))}<small>${dd===0?'Today':dd===1?'Tomorrow':esc(fmtD(d,{weekday:'long'}))}</small></h3><div>${l.map(evRow).join('')}</div></div>`}).join('')||'<div class="empty">No games listed in the next three weeks for this filter.</div>';
+}
+
+/* ---------- Bradley games ---------- */
+function repOf(key,kind){const u=(S.reports[key]||{})[kind];if(u&&/^[\w-]+$/.test(u.id))return {href:'/_blob/'+u.id,at:u.at};const f=(D.reports[key]||{})[kind];if(f&&/^reports\/[\w.-]+\.pdf$/.test(f.file))return {href:f.file,at:f.at};return null}
+function repCell(g,kind,had){
+  const r=repOf(g.date,kind);
+  let h=r?`<button class="btn pdfb" data-pdf="${esc(r.href)}" data-t="${esc((kind==='pre'?'Pregame scout':'Postgame report')+' · '+(g.opp?(g.home?'vs. ':'at ')+g.opp:''))}">View</button>`:'<span class="mute">—</span>';
+  if(S.assets)h+=` <button class="up" data-up="${esc(g.date)}|${kind}">${r?'Replace':'Upload'}</button>`;
+  return `<div class="rep">${h}</div>`;
+}
+function renderGames(){
+  const gs=D.bradley.games;const played=gs.filter(g=>g.date<TODAY).length;
+  $('#gSub').textContent=`${D.bradley.season} · ${played} played · ${gs.length-played} to go`;
+  $('#gTable tbody').innerHTML=gs.map(g=>`<tr class="${g.date<TODAY?'done':''}"><td>${esc(fmtD(g.date))}</td><td><b>${g.home?'vs.':'at'} ${esc(g.opp)}</b></td><td>${esc([g.time,g.site].filter(Boolean).join(' · ')||'')}</td><td>${repCell(g,'pre',g.pre)}</td><td>${repCell(g,'post',g.post)}</td></tr>`).join('')
+;
+  const card=(k,t,dd)=>{const r=repOf('season',k);return `<div class="fp"><h3>${esc(t)}</h3><p class="sm mute" style="margin:6px 0 10px">${esc(dd)}</p><div class="rep">${r?`<button class="btn pri pdfb" data-pdf="${esc(r.href)}" data-t="${esc(t)}">Open report</button> <span class="xs mute">Updated ${esc(new Date(r.at).toLocaleDateString('en-US',{month:'short',day:'numeric'}))}</span>`:`<span class="tag">After the first MVC game</span>`}${S.assets?` <button class="up" data-up="season|${k}">${r?'Replace':'Upload'}</button>`:''}</div></div>`};
+  $('#fullCards').innerHTML=card('full','Full-season S² box score','The 7-page postgame format with every game’s numbers and shots added together: tempo, shot charts, shot diet, player on-floor rates, offense and defense.');
+  const SR=[['nc_full','Non-conference S² box score','The 7-page postgame format with all nine games combined.'],['d1','S² season report','Every S² goal across the Division I non-conference games, game log, shot charts and win/loss patterns.'],['lineups','Lineup & roster analytics','Five-man units, pairs, on/off numbers, shot making by zone and the rotation plan.']];
+  const nc=gs.filter(g=>g.date<'2026-12-15');const ncW=nc.filter(g=>g.res&&g.res[0]==='W').length;
+  $('#ncSub').textContent=`· ${nc.length} Division I games · Nov ${new Date(nc[0].date+'T12:00').getDate()} – ${new Date(nc[nc.length-1].date+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric'})}`;
+  const mvc=gs.filter(g=>g.date>='2026-12-15'),mvcPlayed=mvc.filter(g=>g.date<TODAY);
+  $('#mvcSub').textContent=mvcPlayed.length?`· ${mvcPlayed.length} conference game${mvcPlayed.length>1?'s':''} played · updates after every game`:`· starts ${fmtD(mvc[0]?.date||'2026-12-18',{month:'short',day:'numeric'})} vs. ${mvc[0]?.opp||'Belmont'} · updates after every game`;
+  const MR=[['mvc_full','MVC S² box score','The 7-page postgame format with every conference game combined. Rebuilt after each MVC game.'],['mvc','S² MVC report','Every S² goal across conference games, game log and shot charts. Rebuilt after each MVC game.'],['mvc_lineups','MVC lineup & roster analytics','Units, pairs and on/off numbers for conference play.']];
+  $('#mvcCards').innerHTML=MR.map(([k,t,dd])=>card(k,t,dd)).join('');
+  $('#mvcGames').innerHTML=mvc.map(g=>{const pre=repOf(g.date,'pre'),post=repOf(g.date,'post');if(!pre&&!post)return '';const lab=`${fmtD(g.date,{month:'short',day:'numeric'})} ${g.home?'vs.':'at'} ${g.opp}`;
+    return (pre?`<button class="btn pdfb" data-pdf="${esc(pre.href)}" data-t="${esc('Pregame scout · '+lab)}">${esc(lab)} · Scout</button>`:'')+(post?`<button class="btn pdfb" data-pdf="${esc(post.href)}" data-t="${esc('Postgame report · '+lab)}">${esc(lab)} · Postgame</button>`:'')}).join('')||'<span class="mute sm">The Belmont scout and postgame report will show here.</span>';
+  $('#ncGames').innerHTML=nc.map(g=>{const r=repOf(g.date,'post');return r?`<button class="btn pdfb" data-pdf="${esc(r.href)}" data-t="${esc('Postgame report · '+(g.home?'vs. ':'at ')+g.opp)}">${esc(fmtD(g.date,{month:'short',day:'numeric'}))} ${g.home?'vs.':'at'} ${esc(g.opp)}</button>`:''}).join('');
+  $('#gSeason').innerHTML=SR.map(([k,t,d])=>{const r=repOf('season',k);return `<div class="fp"><h3>${esc(t)}</h3><p class="sm mute" style="margin:6px 0 10px">${esc(d)}</p><div class="rep">${r?`<button class="btn pri pdfb" data-pdf="${esc(r.href)}" data-t="${esc(t)}">Open report</button> <span class="xs mute">Updated ${esc(new Date(r.at).toLocaleDateString('en-US',{month:'short',day:'numeric'}))}</span>`:`<span class="tag">Coming soon</span>`}${S.assets?` <button class="up" data-up="season|${k}">${r?'Replace':'Upload'}</button>`:''}</div></div>`}).join('');
+  $('#gNote').textContent='Postgame reports post about 30 minutes after each game; pregame scouts post two days before.'+(S.assets?' You can also upload a PDF to any game.':'');
+}
+$('#gSeason').onclick=$('#gTable').onclick=e=>{const b=e.target.closest('[data-up]');if(!b)return;$('#gFile').dataset.k=b.dataset.up;$('#gFile').click()};
+$('#gFile').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f||!S.assets||!S.db)return;const[date,kind]=e.target.dataset.k.split('|');
+  try{toast('Uploading '+f.name+'…');const r=await S.assets.upload(f);const cur={...(S.reports[date]||{})};cur[kind]={id:r.id,name:f.name,at:new Date().toISOString()};await S.db.doc('reports/'+date).set(cur);toast('Report added')}catch(err){toast('Upload failed: '+(err&&err.message||'try again'))}};
+
+/* ---------- ITK ---------- */
+function renderItk(){
+  const P=D.itk.players;const confs=[...new Set(P.map(p=>p.conf).filter(Boolean))].sort();
+  $('#iConf').innerHTML='<option value="">All conferences</option>'+confs.map(c=>`<option ${c===F.iConf?'selected':''}>${esc(c)}</option>`).join('');
+  $('#iPos').value=F.iPos;$('#iQ').value=F.iQ;
+  const q=F.iQ.toLowerCase();
+  const l=P.filter(p=>(F.iDiv==='All'||p.div===F.iDiv)&&(!F.iConf||p.conf===F.iConf)&&(!F.iPos||p.group===F.iPos)&&(!q||(p.name+' '+p.school).toLowerCase().includes(q)))
+    .sort((a,b)=>{const k=F.iSort;if(k==='name')return a.name.localeCompare(b.name)*-F.iDir;return ((a[k]??-1)-(b[k]??-1))*F.iDir});
+  $('#iSub').textContent=`${l.length} of ${P.length} players · ${D.itk.status||''}`;
+  $('#iTable tbody').innerHTML=l.map(p=>`<tr><td><div style="display:flex;gap:10px;align-items:center">${avatar(kkey(p),p.name,'sm')}<div><b>${esc(p.name)}</b><div class="xs mute">${esc(p.school)}${p.conf?' · '+esc(p.conf):''}</div>${S.assets?`<button class="up" data-photo="${esc(kkey(p))}">${S.photos[kkey(p)]?'Change photo':'Add photo'}</button>`:''}</div></div></td><td><span class="tag">${esc(p.div)}</span> <span class="xs">${esc([p.pos,p.height].filter(Boolean).join(' · '))}</span></td><td>${esc(p.cls)}</td><td class="n"><b>${p.ppg??'—'}</b></td><td class="n">${p.rpg??'—'}</td><td class="n">${p.apg??'—'}</td><td class="n">${p.gp??'—'}</td><td class="xs">${p.statsSeason&&p.statsSeason!=='2026-27'?`<span class="tag warn">${esc(p.statsSeason)} stats</span> `:''}${p.notes.length?`<details><summary>Notes</summary>${p.notes.map(n=>`<div>${esc(n)}</div>`).join('')}</details>`:''}<div class="links">${p.links.map(x=>A(x.url,x.label)).join('')}</div></td></tr>`).join('');
+  document.querySelectorAll('#iTable th button').forEach(b=>b.setAttribute('aria-sort',b.dataset.k===F.iSort?(F.iDir<0?'descending':'ascending'):'none'));
+  $('#iHon').innerHTML=D.itk.honors.map(h=>`<div class="fp"><span class="tag">${esc(h.div)}</span> <span class="xs mute">${esc(h.date?fmtD(h.date,{month:'short',day:'numeric',year:'numeric'}):'')}</span><h3 style="margin-top:6px">${esc(h.name)}</h3><div class="xs mute">${esc(h.school)}</div><p style="margin:8px 0 4px;font-weight:600">${esc(h.award)}</p><div class="sm">${esc(h.text)}</div><div class="xs mute">${esc(h.period)}</div><div class="links" style="margin-top:6px">${h.links.map(x=>A(x.url,x.label)).join('')}</div></div>`).join('');
+}
+$('#iTable thead').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;if(F.iSort===k)F.iDir*=-1;else{F.iSort=k;F.iDir=k==='name'?1:-1}saveF();renderItk()};
+
+/* ---------- former ---------- */
+function renderFormer(){
+  const P=[...D.former.players];
+  if(F.fSort==='Recent')P.sort((a,b)=>((b.last&&b.last.label)||'').localeCompare((a.last&&a.last.label)||''));
+  else if(F.fSort==='Scoring')P.sort((a,b)=>(+b.ppg||0)-(+a.ppg||0));else P.sort((a,b)=>a.name.localeCompare(b.name));
+  $('#fSub').textContent=`${P.length} players · ${D.former.status||''}`;
+  $('#fGrid').innerHTML=P.map(f=>{const l=f.last,hot=l&&l.label&&dayDiff(l.label)>=-2;return `<div class="fp ${hot?'hot':''}"><div style="display:flex;gap:12px;align-items:center">${avatar(fkey(f),f.name)}<div><h3>${esc(f.name)}</h3><div class="sm mute">${esc(f.school)} · ${esc(f.meta)}</div></div>${S.assets?`<button class="up" style="margin-left:auto" data-photo="${esc(fkey(f))}">${S.photos[fkey(f)]?'Change photo':'Add photo'}</button>`:''}</div><div class="xs mute" style="margin-top:6px">${esc(f.season)}</div><div class="avg"><div>${esc(f.ppg||'—')}<span>PPG</span></div><div>${esc(f.rpg||'—')}<span>RPG</span></div><div>${esc(f.apg||'—')}<span>APG</span></div></div><div class="xs mute">${esc(f.secondary)}</div>${l?`<div class="lg">${hot?'<span class="tag pri">Just played</span> ':''}<b>${esc(fmtD(l.label,{month:'short',day:'numeric'}))}</b> ${esc(l.matchup)}<div><b>${esc(l.line)}</b> · ${esc(l.secondary)} ${A(l.url,'Box ↗')}</div></div>`:''}${f.log.length?`<details><summary>Game log (${f.log.length})</summary><div class="scroll"><table><thead><tr><th>Date</th><th>Opponent</th><th class="n">PTS</th><th class="n">REB</th><th class="n">AST</th><th class="n">MIN</th></tr></thead><tbody>${f.log.map(g=>`<tr><td>${esc(g.date.slice(5))}</td><td>${safe(g.url)?A(g.url,g.opp):esc(g.opp)}</td><td class="n">${esc(g.pts)}</td><td class="n">${esc(g.reb)}</td><td class="n">${esc(g.ast)}</td><td class="n">${esc(g.min)}</td></tr>`).join('')}</tbody></table></div></details>`:''}<div class="links" style="margin-top:8px">${f.links.map(x=>A(x.url,x.label)).join('')}</div></div>`}).join('');
+}
+
+/* ---------- agents ---------- */
+const digits=p=>(p||'').replace(/[^\d+]/g,'');
+function renderAgents(){
+  const q=($('#aQ').value||'').toLowerCase();
+  const l=D.agents.filter(a=>(a.name+' '+a.agency).toLowerCase().includes(q));
+  $('#aSub').textContent=`${D.agents.length} contacts`;
+  $('#aList').innerHTML=l.map(a=>{const d=digits(a.phone);return `<div class="ag"><div><b>${esc(a.name)}</b>${a.agency?` <span class="sm mute">· ${esc(a.agency)}</span>`:''}<div class="ph">${esc(a.phone)}</div></div><div class="acts"><a class="btn" href="tel:${esc(d)}">Call</a><a class="btn" href="sms:${esc(d)}">Text</a><a class="btn" href="https://wa.me/${esc(d.replace('+',''))}" target="_blank" rel="noopener">WhatsApp</a><button class="btn" data-copy="${esc(a.phone)}">Copy</button></div></div>`}).join('')||'<div class="empty">No contact matches.</div>';
+}
+$('#aQ').oninput=renderAgents;
+document.addEventListener('click',async e=>{const c=e.target.closest('[data-copy]');if(c){try{await navigator.clipboard.writeText(c.dataset.copy);toast('Copied '+c.dataset.copy)}catch{toast(c.dataset.copy)}}});
+
+/* ---------- prospect detail ---------- */
+const dlg=$('#dlg');let openId=null;
+function openP(id){openId=id;renderDlg();if(!dlg.open)dlg.showModal()}
+function renderDlg(){
+  const p=byId(openId);if(!p){dlg.open&&dlg.close();return}
+  const can=S.db&&S.canWrite!==false;
+  const kv=(k,v)=>v?`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`:'';
+  const staffList=staffOpts();
+  dlg.innerHTML=`<div class="dh">${avatar(p.id,p.name,'lg','background:#fff;color:var(--band)')}<div><h2 id="dlgName">${esc(p.name)}</h2><div class="sm" style="opacity:.9">${esc([p.height,p.pos,p.classYear&&('Class '+p.classYear),p.board].filter(Boolean).join(' · '))}</div></div><button class="x" aria-label="Close">×</button></div><div class="db">
+  <div class="ctl"><label>Tier<select id="dTier" ${can?'':'disabled'}>${TIERS.map(t=>`<option ${t===p._tier?'selected':''}>${t}</option>`).join('')}</select></label><label>Staff owner<input id="dStaff" list="staffDl" value="${esc(p._staff)}" placeholder="Initials" size="8" ${can?'':'disabled'}><datalist id="staffDl">${staffList.map(s=>`<option value="${esc(s)}">`).join('')}</datalist></label>${S.assets?`<label>&nbsp;<button class="btn" type="button" data-photo="${esc(p.id)}">${S.photos[p.id]||D.photos[p.id]?'Change photo':'Add photo'}</button></label>`:''}${p.added&&can?'<label>&nbsp;<button class="btn" id="dDel">Remove</button></label>':''}<span class="xs mute" style="align-self:end">${can?'Changes save for the whole staff.':'Read only.'}</span></div>
+  <dl class="kv" style="margin-top:14px">${kv('School / team',p.team)}${kv('Location',p.location)}${kv('Hometown',p.hometown)}${kv('Status',p.status)}${kv('Rankings',(p.badges||[]).join(' · '))}${kv('Latest game',p.last)}${kv('Season',p.season)}${kv('Standout',p.standout)}${kv('Honor',p.award)}${kv('Next listed',p.next)}${kv('Contact',p.contact)}${kv('Roster',p.rosterNote)}${kv('Last checked',p.checked)}</dl>
+  ${(p.socials||[]).length?`<div class="links" style="margin-top:10px">${p.socials.map(s=>A(s.url,s.label)).join('')}</div>`:''}
+  <div id="dNotes">${(p.notes||[]).map(n=>`<div class="note">${esc(n.text)}<div class="xs mute">${esc(n.by)} · ${esc(n.date)} · from old HQ</div></div>`).join('')}${p._notes.sort((a,b)=>(b.at||'').localeCompare(a.at||'')).map(n=>`<div class="note">${esc(n.text)}<div class="xs mute">${esc(S.names[n.by]||'Staff')} · ${esc(n.at?new Date(n.at).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'')}</div></div>`).join('')}${p.evalNote?`<div class="xs mute" style="margin-top:6px">${esc(p.evalNote)}</div>`:''}</div>
+  ${can?`<form id="dNoteF" style="margin-top:8px"><textarea id="dNoteT" placeholder="Add a scouting note, call recap or film take" aria-label="New note"></textarea><button class="btn pri" style="margin-top:6px">Save note</button></form>`:''}
+  ${(p.upcoming||[]).length?`<h4>Upcoming team games</h4>${p.schedTeam?`<div class="xs mute">${esc(p.schedTeam)}</div>`:''}<ul class="plain">${p.upcoming.filter(u=>dayDiff(u.date)>=-1).map(u=>`<li><b>${esc(fmtD(u.date,{month:'short',day:'numeric'}))}</b> · ${esc(u.text)}</li>`).join('')}</ul>${p.schedUrl?`<div class="sm">${A(p.schedUrl,'Team schedule ↗')}</div>`:''}`:''}
+  ${(p.games||[]).length?`<h4>Game stats</h4><ul class="plain">${p.games.map(g=>`<li>${esc(g.text)} ${A(g.url,'Source ↗')}</li>`).join('')}</ul>`:''}
+  ${(p.profile||[]).length?`<h4>Profile</h4><dl class="kv">${p.profile.map(x=>kv(x.k,x.v)).join('')}</dl>`:''}
+  ${(p.contacts||[]).length?`<h4>Coaching contacts</h4><ul class="plain">${p.contacts.map(c=>`<li><b>${esc(c.role)}</b> · ${esc(c.name)} · <a href="tel:${esc(digits(c.phone))}">${esc(c.phone)}</a> <button class="up" data-copy="${esc(c.phone)}">Copy</button></li>`).join('')}</ul>`:''}
+  ${(p.links||[]).length||(p.evidence||[]).length||p.teamUrl?`<h4>Sources and film</h4><div class="links">${(p.links||[]).map(x=>A(x.url,x.label+' ↗')).join('')}${p.teamUrl?A(p.teamUrl,'Team site ↗'):''}${p.source?A(p.source,'Stats source ↗'):''}</div>${(p.evidence||[]).length?`<details><summary>Verification trail (${p.evidence.length})</summary><ul class="plain">${p.evidence.map(e=>`<li><b>${esc(e.label)}</b> · ${esc(e.text)} ${A(e.url,'↗')}</li>`).join('')}</ul></details>`:''}`:''}
+  ${(p.profileMeta||[]).map(m=>`<div class="xs mute" style="margin-top:6px">${esc(m)}</div>`).join('')}
+  </div>`;
+}
+dlg.addEventListener('click',async e=>{
+  if(e.target===dlg||e.target.closest('.x')){dlg.close();return}
+  if(e.target.id==='dDel'){const p=byId(openId);if(p&&p.added){await S.db.doc('added/'+p._id).delete().catch(()=>toast('Could not remove'));dlg.close()}}
+});
+dlg.addEventListener('change',async e=>{
+  if(e.target.id==='dTier'||e.target.id==='dStaff'){const p=byId(openId);const tier=$('#dTier').value,staff=$('#dStaff').value.trim().toUpperCase();
+    if(p.added){await S.db.doc('added/'+p._id).update({tier,staff}).catch(err=>fail(err));return}
+    await S.db.doc('edits/'+p.id).set({tier,staff,by:S.uid||'',at:new Date().toISOString()}).then(()=>toast('Saved for the staff')).catch(err=>fail(err))}
+});
+dlg.addEventListener('submit',async e=>{e.preventDefault();if(e.target.id==='dNoteF'){const t=$('#dNoteT').value.trim();if(!t)return;
+  try{await S.db.collection('notes').add({pid:openId,text:t.slice(0,4000),by:S.uid||'',at:new Date().toISOString()});toast('Note saved')}catch(err){fail(err)}}
+  if(e.target.id==='addF'){const f=new FormData(e.target);const o=Object.fromEntries([...f].map(([k,v])=>[k,String(v).trim()]));if(!o.name)return;
+    o.staff=(o.staff||'').toUpperCase();o.by=S.uid||'';o.at=new Date().toISOString();
+    try{await S.db.collection('added').add(o);dlg.close();toast(o.name+' added')}catch(err){fail(err)}}
+});
+function fail(err){if(err&&err.code==='invalid_argument'){S.canWrite=false;toast('You have view-only access')}else toast('Not saved — try again')}
+$('#addBtn').onclick=()=>{openId=null;dlg.innerHTML=`<div class="dh"><h2 id="dlgName">Add prospect</h2><button class="x" aria-label="Close">×</button></div><form class="db form" id="addF">
+ <label class="full">Name<input name="name" required></label>
+ <label>Level<select name="board"><option>JUCO</option><option>High School</option><option>International</option></select></label>
+ <label>Tier<select name="tier">${TIERS.slice(0,3).map(t=>`<option ${t==='Evaluating'?'selected':''}>${t}</option>`).join('')}</select></label>
+ <label>Position<input name="pos" placeholder="G, Wing, F, C…"></label><label>Height<input name="height" placeholder="6′7″"></label>
+ <label>Class<input name="classYear" placeholder="Sophomore or 2027"></label><label>Staff owner<input name="staff" placeholder="Initials"></label>
+ <label class="full">School / team<input name="team"></label><label class="full">Location<input name="location"></label>
+ <label class="full">Why we like him<textarea name="status"></textarea></label>
+ <p class="xs mute full">The next daily refresh looks up his roster page, stats and schedule.</p>
+ <div class="full"><button class="btn pri">Add to board</button></div></form>`;dlg.showModal()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b&&!b.closest('dialog'))openP(b.dataset.p)});
+
+/* ---------- photos ---------- */
+async function shrink(file){
+  const url=URL.createObjectURL(file);
+  try{const img=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=url});
+    const side=Math.min(img.naturalWidth,img.naturalHeight),c=document.createElement('canvas'),T=480;c.width=c.height=Math.min(T,side);
+    const sx=(img.naturalWidth-side)/2,sy=Math.max(0,(img.naturalHeight-side)*0.25);
+    c.getContext('2d').drawImage(img,sx,sy,side,side,0,0,c.width,c.height);
+    return await new Promise(ok=>c.toBlob(b=>ok(b||file),'image/jpeg',0.86));
+  }catch{return file}finally{URL.revokeObjectURL(url)}
+}
+async function savePhoto(key,file){
+  const blob=await shrink(file);const r=await S.assets.upload(blob);
+  await S.db.doc('photos/'+key).set({id:r.id,by:S.uid||'',at:new Date().toISOString()});
+}
+function photoTargets(){return [...all().map(p=>({key:p.id,name:p.name})),...D.former.players.map(f=>({key:fkey(f),name:f.name})),...D.itk.players.map(p=>({key:kkey(p),name:p.name}))]}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-photo]');if(!b)return;e.stopPropagation();$('#oneFile').dataset.k=b.dataset.photo;$('#oneFile').click()},true);
+$('#oneFile').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f||!S.assets||!S.db)return;
+  try{toast('Uploading photo…');await savePhoto(e.target.dataset.k,f);toast('Photo saved')}catch(err){toast('Photo not saved: '+(err&&err.message||'try again'))}};
+$('#bulkBtn').onclick=()=>$('#bulkFile').click();
+$('#bulkFile').onchange=async e=>{const files=[...e.target.files];e.target.value='';if(!files.length||!S.assets||!S.db)return;
+  const T=photoTargets();let ok=0;const miss=[];
+  for(const f of files){const n=slug(f.name.replace(/\.[^.]+$/,'').replace(/[_]+/g,' ').replace(/\d+$/,''));
+    const t=T.find(x=>slug(x.name)===n)||T.find(x=>n&&(slug(x.name).includes(n)||n.includes(slug(x.name))));
+    if(!t){miss.push(f.name);continue}
+    try{toast(`Uploading ${ok+1}…`);await savePhoto(t.key,f);ok++}catch{miss.push(f.name)}}
+  toast(`${ok} photo${ok===1?'':'s'} added${miss.length?` · no match for ${miss.slice(0,3).join(', ')}${miss.length>3?'…':''}`:''}`);
+};
+
+/* ---------- PDF viewer ---------- */
+let pdfLib=null;
+function loadPdfLib(){
+  if(pdfLib)return pdfLib;
+  pdfLib=new Promise((ok,no)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
+    sc.onload=()=>{try{window.pdfjsLib.GlobalWorkerOptions.workerSrc='lib/pdf.worker.min.js';ok(window.pdfjsLib)}catch(e){no(e)}};sc.onerror=()=>no(new Error('viewer did not load'));document.head.appendChild(sc)});
+  pdfLib.catch(()=>{pdfLib=null});return pdfLib;
+}
+const pdfv=$('#pdfv');let pdfTok=0;
+async function openPdf(url,title){
+  const tok=++pdfTok;$('#pdfTitle').textContent=title||'Report';$('#pdfInfo').textContent='';
+  const box=$('#pdfPages');box.innerHTML='<div class="empty">Loading report…</div>';if(!pdfv.open)pdfv.showModal();
+  try{
+    const lib=await loadPdfLib();
+    const doc=await lib.getDocument({url}).promise;if(tok!==pdfTok)return;
+    box.innerHTML='';$('#pdfInfo').textContent=doc.numPages+' pages';
+    const W=Math.min(box.clientWidth-24,1060),dpr=Math.min(window.devicePixelRatio||1,2);
+    for(let i=1;i<=doc.numPages;i++){
+      const pg=await doc.getPage(i);if(tok!==pdfTok)return;
+      const v1=pg.getViewport({scale:1}),sc=(W/v1.width)*dpr,vp=pg.getViewport({scale:sc});
+      const cv=document.createElement('canvas');cv.width=vp.width;cv.height=vp.height;cv.setAttribute('aria-label','Page '+i);box.appendChild(cv);
+      await pg.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise;
+    }
+  }catch(err){if(tok===pdfTok)box.innerHTML='<div class="empty">This report could not be shown. Try again in a moment.</div>'}
+}
+pdfv.addEventListener('click',e=>{if(e.target===pdfv||e.target.closest('.x')){pdfTok++;pdfv.close()}});
+document.addEventListener('click',e=>{const b=e.target.closest('.pdfb');if(b){e.preventDefault();openPdf(b.dataset.pdf,b.dataset.t)}});
+
+/* ---------- routing ---------- */
+const VIEWS={today:renderToday,board:renderBoard,calendar:renderCal,games:renderGames,itk:renderItk,former:renderFormer,agents:renderAgents};
+function route(){const v=(location.hash||'#today').slice(1);const k=VIEWS[v]?v:'today';
+  document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+k));
+  document.querySelectorAll('nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+k));VIEWS[k]()}
+window.addEventListener('hashchange',()=>{route();scrollTo(0,0)});
+const rerender=()=>{renderHeader();route();if(dlg.open&&openId)renderDlg()};
+$('#bQ').value=F.bQ;$('#bQ').oninput=e=>{F.bQ=e.target.value;saveF();renderBoard()};
+$('#bPos').value=F.bPos;$('#bPos').onchange=e=>{F.bPos=e.target.value;saveF();renderBoard()};
+$('#bStaff').onchange=e=>{F.bStaff=e.target.value;saveF();renderBoard()};
+$('#bClosed').checked=F.bClosed;$('#bClosed').onchange=e=>{F.bClosed=e.target.checked;saveF();renderBoard()};
+$('#cTier').value=F.cTier;$('#cTier').onchange=e=>{F.cTier=e.target.value;saveF();renderCal()};
+$('#cStaff').onchange=e=>{F.cStaff=e.target.value;saveF();renderCal()};
+$('#iQ').oninput=e=>{F.iQ=e.target.value;saveF();renderItk()};
+$('#iConf').onchange=e=>{F.iConf=e.target.value;saveF();renderItk()};
+$('#iPos').onchange=e=>{F.iPos=e.target.value;saveF();renderItk()};
+seg($('#bLevel'),['All','JUCO','High School','International'],'bLevel',renderBoard);
+seg($('#cLevel'),['All','JUCO','High School','International'],'cLevel',renderCal);
+seg($('#iDiv'),['All','D1','D2','D3','NAIA'],'iDiv',renderItk);
+seg($('#fSort'),['Recent','Scoring','A–Z'],'fSort',renderFormer);
+
+/* ---------- load ---------- */
+(async()=>{ const BOSS=true;
+  const files=['prospects','itk','former','agents','bradley','updates','meta'];
+  try{
+    const res=await Promise.all(files.map(f=>fetch('data/'+f+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(f);return r.json()})));
+    files.forEach((f,i)=>D[f]=res[i]);
+    try{const r=await fetch('data/photos.json',{cache:'no-cache'});if(r.ok)D.photos=await r.json()}catch{}
+    try{const r=await fetch('data/reports.json',{cache:'no-cache'});if(r.ok)D.reports=await r.json()}catch{}
+  }catch(err){$('#fresh').textContent='Could not load the board data ('+err.message+'). Reload to try again.';return}
+  rerender();
+  if(BOSS)return;
+  // live staff layer
+  let user=null;try{user=await claude.use('user')}catch{}
+  S.user=user;if(user){try{S.uid=await user.id()}catch{};try{S.canWrite=await user.can('data.write')}catch{}}
+  let db=null;try{db=await claude.use('db')}catch{}
+  if(!db){const s=$('#syncState');if(s)s.textContent='Staff edits unavailable in this view';return}
+  S.db=db;try{S.assets=await claude.use('assets')}catch{}
+  if(S.canWrite!==false)$('#addBtn').hidden=false;
+  if(S.assets){$('#bulkBtn').hidden=false;document.querySelectorAll('.bulkAlt').forEach(b=>{b.hidden=false;b.onclick=()=>$('#bulkFile').click()})}
+  const tm=setTimeout(()=>{const s=$('#syncState');if(s)s.textContent='Staff edits may be out of date — still connecting'},10000);
+  const names=async()=>{if(!user)return;const ids=[...new Set(S.notes.map(n=>n.by).filter(Boolean))];if(!ids.length)return;try{const ps=await user.profiles(ids);for(const id of ids)S.names[id]=(ps[id]&&ps[id].name)||'Staff'}catch{}};
+  const live=(path,fn)=>db.collection(path).onSnapshot(snap=>{if(!snap.metadata.fromCache)clearTimeout(tm);fn(snap);rerender()},()=>{clearTimeout(tm)});
+  live('edits',s=>{S.edits={};for(const d of s.docs)S.edits[d.id]=d.data()});
+  live('notes',s=>{S.notes=s.docs.map(d=>({...d.data(),_id:d.id}));names().then(rerender)});
+  live('added',s=>{S.added=s.docs.map(d=>({...d.data(),_id:d.id}))});
+  live('reports',s=>{S.reports={};for(const d of s.docs)S.reports[d.id]=d.data()});
+  live('photos',s=>{S.photos={};for(const d of s.docs)S.photos[d.id]=d.data()});
+})();
+}
+</script>
+</body>
+</html>
