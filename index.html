@@ -356,7 +356,7 @@ function renderToday(){
   const perf=[];
   for(const p of all())for(const g of p.games||[]){const d=textDate(g.text);if(d&&dayDiff(d)>=WIN&&dayDiff(d)<=0)perf.push({d,s:gs(g.text),html:`<button class="who" data-p="${esc(p.id)}">${esc(p.name)}</button> <span class="tag">${esc(p.board)}</span><div class="xs">${esc(g.text)} ${A(g.url,'Box ↗')}</div>`})}
   for(const p of all()){const d=textDate(p.last);if(d&&dayDiff(d)>=WIN&&dayDiff(d)<=0)perf.push({d,s:gs(p.last),html:`<button class="who" data-p="${esc(p.id)}">${esc(p.name)}</button> <span class="tag">${esc(p.board)}</span><div class="xs">${esc(p.last)}</div>`})}
-  for(const f of D.former.players){const l=f.last;if(l&&l.label&&dayDiff(l.label)>=(TOP?WIN:-3)&&dayDiff(l.label)<=0)perf.push({d:l.label,s:gs(l.line+' '+l.secondary),html:`<b>${esc(f.name)}</b> <span class="tag red">Former · ${esc(f.school)}</span><div class="xs">${esc(l.matchup)} · ${esc(l.line)} · ${esc(l.secondary)} ${A(l.url,'Box ↗')}</div>`})}
+  for(const f of D.former.players){const l=f.last;if(!TOP&&l&&l.label&&dayDiff(l.label)>=-3&&dayDiff(l.label)<=0)perf.push({d:l.label,s:gs(l.line+' '+l.secondary),html:`<b>${esc(f.name)}</b> <span class="tag red">Former · ${esc(f.school)}</span><div class="xs">${esc(l.matchup)} · ${esc(l.line)} · ${esc(l.secondary)} ${A(l.url,'Box ↗')}</div>`})}
   perf.sort((a,b)=>b.d.localeCompare(a.d));
   if(TOP){perf.sort((a,b)=>b.s-a.s);perf.length=Math.min(perf.length,TOP)}
   $('#tPerf').innerHTML=perf.map(x=>`<div class="row"><div class="when">${esc(fmtD(x.d,{month:'short',day:'numeric'}))}</div><div>${x.html}</div></div>`).join('')||'<div class="empty">No new box scores in the last week. The daily refresh adds them as they post.</div>';
