@@ -66,7 +66,7 @@ nav a[aria-current]{color:var(--ink);border-color:var(--red)}
  <div class="next" id="nextGame" hidden></div>
 </div></header>
 <nav aria-label="Sections"><div class="wrap">
- <a href="#today">Today</a><a href="#board">Prospects</a><a href="#itk">In the Know</a><a href="#former">Former Recruits</a><a href="#games">Bradley games</a>
+ <a href="#today">Today</a><a href="#board">Prospects</a><a href="#former">Former Recruits</a><a href="#games">Bradley games</a><a href="#itk">In the Know</a>
 </div></nav>
 <div class="wrap fresh mute" id="fresh">Loading the board…</div>
 
@@ -92,13 +92,13 @@ main{padding-bottom:64px}
  <div class="head"><h1 id="todayTitle">Today</h1><span class="mute" id="todaySub"></span></div>
  <div class="cols">
   <div>
-   <div class="panel"><h2>On the floor today and tomorrow </h2><div id="tGames"></div></div>
-   <div class="panel"><h2>Recent performances</h2><div id="tPerf"></div></div>
+   <div class="panel"><h2>On the floor today and tomorrow <a href="#calendar">Full calendar</a></h2><div id="tGames"></div></div>
+   <div id="tPerf" hidden></div>
   </div>
   <div>
    <div class="panel"><h2>Priority board <a href="#board">All prospects</a></h2><div id="tPri"></div></div>
    <div id="tNotes" hidden></div>
-   <div class="panel"><h2>News and offers</h2><div id="tNews"></div></div>
+   <div id="tNews" hidden></div>
   </div>
  </div>
 </section>
@@ -146,7 +146,7 @@ main{padding-bottom:64px}
 <section class="view" id="v-calendar">
  <div class="head"><h1>Calendar</h1><span class="mute">Bradley games and every prospect's team games, next three weeks</span></div>
  <div class="filters">
-  <div class="seg" id="cLevel" role="group" aria-label="Level"></div>
+  <div class="seg" id="cLevel" role="group" aria-label="Level" hidden></div>
   <select id="cTier" aria-label="Tier"><option value="">All tiers</option><option>Priority</option><option>Evaluating</option><option>Watch list</option></select>
   <select id="cStaff" aria-label="Staff owner"><option value="">Any staff</option></select>
  </div>
@@ -162,6 +162,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 th button{all:unset;cursor:pointer}th button:focus-visible{outline:2px solid var(--red)}
 tr.done td{color:var(--mute)}
 .rep{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.rbtn{display:inline-flex;align-items:center;min-height:32px;font-size:13px;text-decoration:none;color:var(--red);margin-top:4px;padding:0 10px}
 .up{font-size:13px;color:var(--red);cursor:pointer;text-decoration:underline;background:none;border:0;padding:0}
 </style>
 <section class="view" id="v-games">
@@ -249,16 +250,19 @@ textarea{width:100%;min-height:80px;resize:vertical}
 #pdfv{width:min(1100px,98vw);max-height:96vh;height:96vh;display:none;flex-direction:column}
 #pdfv[open]{display:flex}
 #pdfv .dh h2{font-size:22px}
+#pdfv .dh .x{margin-left:10px}
+@media(max-width:600px){#pdfv .dh{flex-wrap:wrap}#pdfInfo{display:none}#pdfDl{font-size:13px;min-height:36px}}
 #pdfPages{flex:1;overflow:auto;background:#3a3d40;padding:12px;display:flex;flex-direction:column;align-items:center;gap:12px}
 #pdfPages canvas{width:100%;max-width:1060px;height:auto;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.4)}
 #pdfPages .empty{color:#ddd;border-color:#777}
 </style>
-<dialog id="pdfv" aria-labelledby="pdfTitle"><div class="dh"><h2 id="pdfTitle">Report</h2><span class="sm" id="pdfInfo" style="opacity:.85"></span><button class="x" aria-label="Close">×</button></div><div id="pdfPages"></div></dialog>
+<dialog id="pdfv" aria-labelledby="pdfTitle"><div class="dh"><h2 id="pdfTitle">Report</h2><span class="sm" id="pdfInfo" style="opacity:.85"></span><a id="pdfDl" class="btn" style="margin-left:auto;display:inline-flex;align-items:center;text-decoration:none;color:#fff;background:rgba(0,0,0,.25);border:0" target="_blank" rel="noopener" download>Full screen / Download</a><button class="x" aria-label="Close" style="margin-left:10px">×</button></div><div id="pdfPages"></div></dialog>
 <div class="toast" id="toast" role="status" hidden></div>
 
 <script>
 {
 const $=s=>document.querySelector(s);
+const rosterBtn=links=>{const l=(links||[]).find(x=>/profile|roster|class source|bio/i.test(x.label||''))||(links||[])[0];return l&&/^https:\/\//.test(l.url)?`<a class="btn rbtn" href="${String(l.url).replace(/"/g,'&quot;')}" target="_blank" rel="noopener">Roster page ↗</a>`:''};
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>/^https:\/\//.test(u||'')?u:'';
 const A=(u,t)=>safe(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:'';
@@ -429,7 +433,7 @@ function renderItk(){
   const l=P.filter(p=>(F.iDiv==='All'||p.div===F.iDiv)&&(!F.iConf||p.conf===F.iConf)&&(!F.iPos||p.group===F.iPos)&&(!q||(p.name+' '+p.school).toLowerCase().includes(q)))
     .sort((a,b)=>{const k=F.iSort;if(k==='name')return a.name.localeCompare(b.name)*-F.iDir;return ((a[k]??-1)-(b[k]??-1))*F.iDir});
   $('#iSub').textContent=`${l.length} of ${P.length} players · ${D.itk.status||''}`;
-  $('#iTable tbody').innerHTML=l.map(p=>`<tr><td><div style="display:flex;gap:10px;align-items:center">${avatar(kkey(p),p.name,'sm')}<div><b>${esc(p.name)}</b><div class="xs mute">${esc(p.school)}${p.conf?' · '+esc(p.conf):''}</div>${S.assets?`<button class="up" data-photo="${esc(kkey(p))}">${S.photos[kkey(p)]?'Change photo':'Add photo'}</button>`:''}</div></div></td><td><span class="tag">${esc(p.div)}</span> <span class="xs">${esc([p.pos,p.height].filter(Boolean).join(' · '))}</span></td><td>${esc(p.cls)}</td><td class="n"><b>${p.ppg??'—'}</b></td><td class="n">${p.rpg??'—'}</td><td class="n">${p.apg??'—'}</td><td class="n">${p.gp??'—'}</td><td class="xs">${p.statsSeason&&p.statsSeason!=='2026-27'?`<span class="tag warn">${esc(p.statsSeason)} stats</span> `:''}${p.notes.length?`<details><summary>Notes</summary>${p.notes.map(n=>`<div>${esc(n)}</div>`).join('')}</details>`:''}<div class="links">${p.links.map(x=>A(x.url,x.label)).join('')}</div></td></tr>`).join('');
+  $('#iTable tbody').innerHTML=l.map(p=>`<tr><td><div style="display:flex;gap:10px;align-items:center">${avatar(kkey(p),p.name,'sm')}<div><b>${esc(p.name)}</b><div class="xs mute">${esc(p.school)}${p.conf?' · '+esc(p.conf):''}</div>${rosterBtn(p.links)}${S.assets?`<button class="up" data-photo="${esc(kkey(p))}">${S.photos[kkey(p)]?'Change photo':'Add photo'}</button>`:''}</div></div></td><td><span class="tag">${esc(p.div)}</span> <span class="xs">${esc([p.pos,p.height].filter(Boolean).join(' · '))}</span></td><td>${esc(p.cls)}</td><td class="n"><b>${p.ppg??'—'}</b></td><td class="n">${p.rpg??'—'}</td><td class="n">${p.apg??'—'}</td><td class="n">${p.gp??'—'}</td><td class="xs">${p.statsSeason&&p.statsSeason!=='2026-27'?`<span class="tag warn">${esc(p.statsSeason)} stats</span> `:''}${p.notes.length?`<details><summary>Notes</summary>${p.notes.map(n=>`<div>${esc(n)}</div>`).join('')}</details>`:''}<div class="links">${p.links.map(x=>A(x.url,x.label)).join('')}</div></td></tr>`).join('');
   document.querySelectorAll('#iTable th button').forEach(b=>b.setAttribute('aria-sort',b.dataset.k===F.iSort?(F.iDir<0?'descending':'ascending'):'none'));
   $('#iHon').innerHTML=D.itk.honors.map(h=>`<div class="fp"><span class="tag">${esc(h.div)}</span> <span class="xs mute">${esc(h.date?fmtD(h.date,{month:'short',day:'numeric',year:'numeric'}):'')}</span><h3 style="margin-top:6px">${esc(h.name)}</h3><div class="xs mute">${esc(h.school)}</div><p style="margin:8px 0 4px;font-weight:600">${esc(h.award)}</p><div class="sm">${esc(h.text)}</div><div class="xs mute">${esc(h.period)}</div><div class="links" style="margin-top:6px">${h.links.map(x=>A(x.url,x.label)).join('')}</div></div>`).join('');
 }
@@ -441,7 +445,7 @@ function renderFormer(){
   if(F.fSort==='Recent')P.sort((a,b)=>((b.last&&b.last.label)||'').localeCompare((a.last&&a.last.label)||''));
   else if(F.fSort==='Scoring')P.sort((a,b)=>(+b.ppg||0)-(+a.ppg||0));else P.sort((a,b)=>a.name.localeCompare(b.name));
   $('#fSub').textContent=`${P.length} players · ${D.former.status||''}`;
-  $('#fGrid').innerHTML=P.map(f=>{const l=f.last,hot=l&&l.label&&dayDiff(l.label)>=-2;return `<div class="fp ${hot?'hot':''}"><div style="display:flex;gap:12px;align-items:center">${avatar(fkey(f),f.name)}<div><h3>${esc(f.name)}</h3><div class="sm mute">${esc(f.school)} · ${esc(f.meta)}</div></div>${S.assets?`<button class="up" style="margin-left:auto" data-photo="${esc(fkey(f))}">${S.photos[fkey(f)]?'Change photo':'Add photo'}</button>`:''}</div><div class="xs mute" style="margin-top:6px">${esc(f.season)}</div><div class="avg"><div>${esc(f.ppg||'—')}<span>PPG</span></div><div>${esc(f.rpg||'—')}<span>RPG</span></div><div>${esc(f.apg||'—')}<span>APG</span></div></div><div class="xs mute">${esc(f.secondary)}</div>${l?`<div class="lg">${hot?'<span class="tag pri">Just played</span> ':''}<b>${esc(fmtD(l.label,{month:'short',day:'numeric'}))}</b> ${esc(l.matchup)}<div><b>${esc(l.line)}</b> · ${esc(l.secondary)} ${A(l.url,'Box ↗')}</div></div>`:''}${f.log.length?`<details><summary>Game log (${f.log.length})</summary><div class="scroll"><table><thead><tr><th>Date</th><th>Opponent</th><th class="n">PTS</th><th class="n">REB</th><th class="n">AST</th><th class="n">MIN</th></tr></thead><tbody>${f.log.map(g=>`<tr><td>${esc(g.date.slice(5))}</td><td>${safe(g.url)?A(g.url,g.opp):esc(g.opp)}</td><td class="n">${esc(g.pts)}</td><td class="n">${esc(g.reb)}</td><td class="n">${esc(g.ast)}</td><td class="n">${esc(g.min)}</td></tr>`).join('')}</tbody></table></div></details>`:''}<div class="links" style="margin-top:8px">${f.links.map(x=>A(x.url,x.label)).join('')}</div></div>`}).join('');
+  $('#fGrid').innerHTML=P.map(f=>{const l=f.last,hot=l&&l.label&&dayDiff(l.label)>=-2;return `<div class="fp ${hot?'hot':''}"><div style="display:flex;gap:12px;align-items:center">${avatar(fkey(f),f.name)}<div><h3>${esc(f.name)}</h3><div class="sm mute">${esc(f.school)} · ${esc(f.meta)}</div></div>${S.assets?`<button class="up" style="margin-left:auto" data-photo="${esc(fkey(f))}">${S.photos[fkey(f)]?'Change photo':'Add photo'}</button>`:''}</div><div class="xs mute" style="margin-top:6px">${esc(f.season)}</div><div class="avg"><div>${esc(f.ppg||'—')}<span>PPG</span></div><div>${esc(f.rpg||'—')}<span>RPG</span></div><div>${esc(f.apg||'—')}<span>APG</span></div></div><div class="xs mute">${esc(f.secondary)}</div>${l?`<div class="lg">${hot?'<span class="tag pri">Just played</span> ':''}<b>${esc(fmtD(l.label,{month:'short',day:'numeric'}))}</b> ${esc(l.matchup)}<div><b>${esc(l.line)}</b> · ${esc(l.secondary)} ${A(l.url,'Box ↗')}</div></div>`:''}${f.log.length?`<details><summary>Game log (${f.log.length})</summary><div class="scroll"><table><thead><tr><th>Date</th><th>Opponent</th><th class="n">PTS</th><th class="n">REB</th><th class="n">AST</th><th class="n">MIN</th></tr></thead><tbody>${f.log.map(g=>`<tr><td>${esc(g.date.slice(5))}</td><td>${safe(g.url)?A(g.url,g.opp):esc(g.opp)}</td><td class="n">${esc(g.pts)}</td><td class="n">${esc(g.reb)}</td><td class="n">${esc(g.ast)}</td><td class="n">${esc(g.min)}</td></tr>`).join('')}</tbody></table></div></details>`:''}<div class="links" style="margin-top:8px;align-items:center">${rosterBtn(f.links)}${f.links.map(x=>A(x.url,x.label)).join('')}</div></div>`}).join('');
 }
 
 /* ---------- agents ---------- */
@@ -544,6 +548,7 @@ function loadPdfLib(){
 const pdfv=$('#pdfv');let pdfTok=0;
 async function openPdf(url,title){
   const tok=++pdfTok;$('#pdfTitle').textContent=title||'Report';$('#pdfInfo').textContent='';
+  const dl=$('#pdfDl');dl.href=url;dl.setAttribute('download',(title||'Report').replace(/[^\w .-]+/g,'').replace(/\s+/g,'_')+'.pdf');
   const box=$('#pdfPages');box.innerHTML='<div class="empty">Loading report…</div>';if(!pdfv.open)pdfv.showModal();
   try{
     const lib=await loadPdfLib();
