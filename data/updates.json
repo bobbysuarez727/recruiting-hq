@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-11",
+  "type": "Big game",
+  "player": "Harouna Coulibaly",
+  "text": "Double-double vs. Southeastern CC (Iowa): 26 PTS, 20 REB, 8 BLK, 2 AST (10/17 FG) as MSU-West Plains won 91–74 (JUCO Advocate game log).",
+  "url": "https://juco-advocate-stats.netlify.app/#players"
+ },
+ {
+  "date": "2026-12-11",
+  "type": "Big game",
+  "player": "Kuai Deng",
+  "text": "31 PTS, 7 REB, 5 AST, 4 STL on 13/19 FG, 5/5 FT as Howard beat Redlands 96–59 (JUCO Advocate game log).",
+  "url": "https://juco-advocate-stats.netlify.app/#players"
+ },
+ {
+  "date": "2026-12-10",
+  "type": "Big game",
+  "player": "Warris Isaiah",
+  "text": "Double-double vs. Florida Gateway: 14 PTS, 10 REB, 3 AST, 2 STL, 1 BLK (6/8 FG) in Indian River State's 104–72 win (JUCO Advocate).",
+  "url": "https://juco-advocate-stats.netlify.app/#players"
+ },
+ {
   "date": "2026-12-09",
   "type": "Big game",
   "player": "D'ontez Walker",
@@ -21,10 +42,66 @@
   "url": "https://cloudtbirds.com/sports/mens-basketball/stats/2026-27/cowley-college/boxscore/4730"
  },
  {
+  "date": "2026-12-09",
+  "type": "Big game",
+  "player": "Terez Holmes",
+  "text": "22 PTS, 9 REB, 4 AST, 3 STL, 2 BLK, 0 TO (8/14 FG, 2/2 3PT) as Barton beat Seward County (JUCO Advocate game log).",
+  "url": "https://juco-advocate-stats.netlify.app/#players"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "Big game",
+  "player": "Sebi Boyogueno",
+  "text": "21 PTS, 9 REB, 3 AST (9/14 FG, 3/5 3PT) as Vincennes lost at SWIC (JUCO Advocate game log).",
+  "url": "https://juco-advocate-stats.netlify.app/#players"
+ },
+ {
   "date": "2026-12-07",
   "type": "Big game",
   "player": "Bob Dickson",
   "text": "22 PTS on 11/12 FG, 5 REB, 3 AST in 25 MIN as Jones beat Bishop State 95–75.",
   "url": "https://jcbobcats.com/sports/mens-basketball/stats/2026-27/bishop-state/boxscore/10555"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "Big game",
+  "player": "Harouna Coulibaly",
+  "text": "Double-double vs. Kaskaskia: 24 PTS, 10 REB, 4 BLK (9/16 FG) as MSU-West Plains won (JUCO Advocate game log).",
+  "url": "https://juco-advocate-stats.netlify.app/#players"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "Big game",
+  "player": "Terez Holmes",
+  "text": "Double-double at Butler: 31 PTS, 18 REB, 3 AST, 3 BLK (13/21 FG, 3/4 3PT) in a Barton loss (JUCO Advocate game log).",
+  "url": "https://juco-advocate-stats.netlify.app/#players"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "Big game",
+  "player": "Abdoul Karim Keita",
+  "text": "Double-double vs. Hill: 9 PTS, 10 REB as South Plains won (JUCO Advocate game log).",
+  "url": "https://juco-advocate-stats.netlify.app/#players"
+ },
+ {
+  "date": "2026-12-03",
+  "type": "Big game",
+  "player": "Boots Perkins",
+  "text": "36 PTS on 9/15 3PT (10/17 FG, 7/8 FT), 5 AST as New Mexico JC beat Otero (JUCO Advocate game log).",
+  "url": "https://juco-advocate-stats.netlify.app/#players"
+ },
+ {
+  "date": "2026-12-03",
+  "type": "Big game",
+  "player": "Bentley Waller",
+  "text": "Double-double at Calhoun: 14 PTS, 11 REB in an Itawamba loss (JUCO Advocate game log).",
+  "url": "https://juco-advocate-stats.netlify.app/#players"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "Big game",
+  "player": "Maxandre Calixte",
+  "text": "29 PTS, 9 REB on 15/15 FT as Miami Dade beat South Georgia Tech (JUCO Advocate game log).",
+  "url": "https://juco-advocate-stats.netlify.app/#players"
  }
 ]

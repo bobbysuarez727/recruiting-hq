@@ -1,5 +1,5 @@
 {
- "status": "Checked Dec 11, 6:25 AM CST",
+ "status": "Checked Dec 12, 6:40 AM CST",
  "players": [
   {
    "name": "Mason Blazer",
@@ -1719,19 +1719,28 @@
    "school": "Evansville",
    "meta": "G · 6'6\" · Jr.",
    "group": "Guards",
-   "season": "2026-27 season · 10 GP",
-   "ppg": "10.1",
-   "rpg": "4.7",
-   "apg": "1.4",
-   "secondary": "28.4 MIN · 36.4% FG · 29.2% 3PT",
+   "season": "2026-27 season · 11 GP",
+   "ppg": "10.0",
+   "rpg": "4.5",
+   "apg": "1.5",
+   "secondary": "27.4 MIN · 36.2% FG · 27.5% 3PT",
    "last": {
-    "label": "2026-12-08",
-    "matchup": "at Ball State Cardinals",
-    "line": "11 PTS · 9 REB · 1 AST",
-    "secondary": "34 MIN · 0 STL · 0 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401927371"
+    "label": "2026-12-11",
+    "matchup": "vs Brescia Bearcats",
+    "line": "9 PTS · 2 REB · 2 AST",
+    "secondary": "17 MIN · 2 STL · 1 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401927372"
    },
    "log": [
+    {
+     "date": "2026-12-11",
+     "opp": "Brescia Bearcats",
+     "pts": "9",
+     "reb": "2",
+     "ast": "2",
+     "min": "17",
+     "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401927372"
+    },
     {
      "date": "2026-12-08",
      "opp": "Ball State Cardinals",
@@ -1840,19 +1849,28 @@
    "school": "San Diego",
    "meta": "G · 6'3\" · Jr.",
    "group": "Guards",
-   "season": "2026-27 season · 9 GP",
+   "season": "2026-27 season · 10 GP",
    "ppg": "2.7",
    "rpg": "0.3",
    "apg": "1.0",
-   "secondary": "7.2 MIN · 53.3% FG · 0.0% 3PT",
+   "secondary": "7.2 MIN · 52.9% FG · 0.0% 3PT",
    "last": {
-    "label": "2026-12-08",
-    "matchup": "vs USC Trojans",
-    "line": "2 PTS · 0 REB · 0 AST",
-    "secondary": "7 MIN · 3 STL · 0 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917563"
+    "label": "2026-12-11",
+    "matchup": "vs Prairie View A&M Panthers",
+    "line": "3 PTS · 0 REB · 1 AST",
+    "secondary": "7 MIN · 1 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917566"
    },
    "log": [
+    {
+     "date": "2026-12-11",
+     "opp": "Prairie View A&M Panthers",
+     "pts": "3",
+     "reb": "0",
+     "ast": "1",
+     "min": "7",
+     "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917566"
+    },
     {
      "date": "2026-12-08",
      "opp": "USC Trojans",
@@ -2194,19 +2212,28 @@
    "school": "Kansas State",
    "meta": "G · 5' 10\" · SO",
    "group": "Guards",
-   "season": "2026-27 season · 10 GP",
-   "ppg": "4.7",
-   "rpg": "1.0",
-   "apg": "1.6",
-   "secondary": "14.2 MIN · 37.1% FG · 27.3% 3PT",
+   "season": "2026-27 season · 11 GP",
+   "ppg": "4.3",
+   "rpg": "0.9",
+   "apg": "1.5",
+   "secondary": "13.5 MIN · 36.1% FG · 26.1% 3PT",
    "last": {
-    "label": "2026-12-08",
-    "matchup": "vs IU Indianapolis Jaguars",
-    "line": "11 PTS · 1 REB · 3 AST",
-    "secondary": "19 MIN · 2 STL · 0 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401909802"
+    "label": "2026-12-11",
+    "matchup": "vs Wichita State Shockers",
+    "line": "0 PTS · 0 REB · 1 AST",
+    "secondary": "8 MIN · 0 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401909803"
    },
    "log": [
+    {
+     "date": "2026-12-11",
+     "opp": "Wichita State Shockers",
+     "pts": "0",
+     "reb": "0",
+     "ast": "1",
+     "min": "8",
+     "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401909803"
+    },
     {
      "date": "2026-12-08",
      "opp": "IU Indianapolis Jaguars",
