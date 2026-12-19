@@ -1,5 +1,5 @@
 {
- "status": "Checked Dec 14, 6:45 AM CST",
+ "status": "Checked Dec 19, 6:30 AM CST",
  "players": [
   {
    "name": "Mason Blazer",
@@ -2463,19 +2463,37 @@
    "school": "Belmont",
    "meta": "G · 6'5\" · So.",
    "group": "Guards",
-   "season": "2026-27 season · 11 GP",
-   "ppg": "4.5",
+   "season": "2026-27 season · 12 GP",
+   "ppg": "4.4",
    "rpg": "0.9",
    "apg": "0.9",
-   "secondary": "17.1 MIN · 46.2% FG · 26.9% 3PT",
+   "secondary": "16.5 MIN · 45.2% FG · 28.6% 3PT",
    "last": {
-    "label": "2026-12-08",
-    "matchup": "at UAB Blazers",
-    "line": "2 PTS · 0 REB · 1 AST",
-    "secondary": "18 MIN · 0 STL · 0 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401919024"
+    "label": "2026-12-18",
+    "matchup": "at Bradley Braves",
+    "line": "3 PTS · 0 REB · 4 AST",
+    "secondary": "15 MIN · 1 STL · 0 BLK",
+    "url": "https://21sports.com/college-basketball/game/belmont-vs-bradley-dec-18-2026-401922514/"
    },
    "log": [
+    {
+     "date": "2026-12-18",
+     "opp": "Bradley Braves",
+     "pts": "3",
+     "reb": "0",
+     "ast": "4",
+     "min": "15",
+     "url": "https://21sports.com/college-basketball/game/belmont-vs-bradley-dec-18-2026-401922514/"
+    },
+    {
+     "date": "2026-12-14",
+     "opp": "Charleston Cougars",
+     "pts": "3",
+     "reb": "1",
+     "ast": "1",
+     "min": "11",
+     "url": "https://cfbtrack.com/basketball/2027/players/198297"
+    },
     {
      "date": "2026-12-08",
      "opp": "UAB Blazers",
