@@ -16,11 +16,19 @@
   },
   "full": {
    "file": "reports/season-full.pdf",
-   "at": "2026-12-10T17:21:00-06:00"
+   "at": "2026-12-18T22:12:00-06:00"
   },
   "nc_full": {
    "file": "reports/season-nc-full.pdf",
    "at": "2026-12-10T17:21:00-06:00"
+  },
+  "mvc": {
+   "file": "reports/mvc-season.pdf",
+   "at": "2026-12-18T22:12:00-06:00"
+  },
+  "mvc_full": {
+   "file": "reports/mvc-full.pdf",
+   "at": "2026-12-18T22:12:00-06:00"
   }
  },
  "2026-11-07": {
@@ -75,6 +83,10 @@
   "pre": {
    "file": "reports/2026-12-18-pre.pdf",
    "at": "2026-12-10T16:05:00-06:00"
+  },
+  "post": {
+   "file": "reports/2026-12-18-post.pdf",
+   "at": "2026-12-18T22:15:00-06:00"
   }
  }
 }
