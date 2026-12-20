@@ -2,6 +2,13 @@
  {
   "date": "2026-12-18",
   "type": "Big game",
+  "player": "Kuai Deng",
+  "text": "28 PTS, 9 REB on 10/12 FG (4/5 3PT, 4/6 FT) — Howard College vs. Trinity Valley Community College (neutral site), W 75–65 (JUCO Advocate game log).",
+  "url": "https://juco-advocate-stats.netlify.app/#players"
+ },
+ {
+  "date": "2026-12-18",
+  "type": "Big game",
   "player": "Bob Dickson",
   "text": "Double-double: 16 PTS, 10 REB, 2 BLK (7/16 FG, 2/2 FT) — Jones College vs. Walters State Community College (neutral site), L 76–78 (JUCO Advocate game log).",
   "url": "https://juco-advocate-stats.netlify.app/#players"
