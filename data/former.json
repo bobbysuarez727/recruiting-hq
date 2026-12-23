@@ -1,24 +1,60 @@
 {
- "status": "Checked Dec 22, 6:40 AM CST",
+ "status": "Checked Dec 23, 6:15 AM CST",
  "players": [
   {
    "name": "Mason Blazer",
    "school": "FIU",
    "meta": "G · 6' 7\" · Jr.",
    "group": "Guards",
-   "season": "2026-27 season · 12 GP",
-   "ppg": "7.7",
-   "rpg": "2.9",
+   "season": "2026-27 season · 13 GP",
+   "ppg": "8.1",
+   "rpg": "2.8",
    "apg": "1.2",
-   "secondary": "17.5 MIN · 38.6% FG · 23.5% 3PT",
+   "secondary": "17.5 MIN · 40.4% FG · 26.8% 3PT",
    "last": {
-    "label": "2026-12-05",
-    "matchup": "at Jacksonville Dolphins",
-    "line": "10 PTS · 5 REB · 2 AST",
-    "secondary": "20 MIN · 0 STL · 1 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401920881"
+    "label": "2026-12-21",
+    "matchup": "vs TCJ (full name not shown on ESPN)",
+    "line": "13 PTS · 1 REB · 2 AST",
+    "secondary": "19 MIN · 0 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401932195"
    },
    "log": [
+    {
+     "date": "2026-12-21",
+     "opp": "TCJ (full name not shown on ESPN)",
+     "pts": "13",
+     "reb": "1",
+     "ast": "2",
+     "min": "19",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401932195"
+    },
+    {
+     "date": "2026-12-20",
+     "opp": "Lehigh Mountain Hawks",
+     "pts": "4",
+     "reb": "2",
+     "ast": "0",
+     "min": "15",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926760"
+    },
+    {
+     "date": "2026-12-16",
+     "opp": "UCF Knights",
+     "pts": "0",
+     "reb": "0",
+     "ast": "1",
+     "min": "11",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921758"
+    },
+    {
+     "date": "2026-12-12",
+     "opp": "Xavier Musketeers",
+     "pts": "6",
+     "reb": "1",
+     "ast": "2",
+     "min": "12",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909549"
+    },
     {
      "date": "2026-12-05",
      "opp": "Jacksonville Dolphins",
@@ -122,7 +158,7 @@
    "ppg": "9.0",
    "rpg": "3.0",
    "apg": "1.0",
-   "secondary": "21.0 MIN · 59.1% FG · 40.0% 3PT",
+   "secondary": "21.5 MIN · 59.1% FG · 40.0% 3PT",
    "last": {
     "label": "2026-11-13",
     "matchup": "at North Dakota State Bison",
@@ -189,15 +225,33 @@
    "ppg": "9.5",
    "rpg": "2.0",
    "apg": "1.4",
-   "secondary": "15.3 MIN · 44.9% FG · 48.0% 3PT",
+   "secondary": "15.2 MIN · 44.9% FG · 48.0% 3PT",
    "last": {
-    "label": "2026-12-12",
-    "matchup": "vs Sam Houston Bearkats",
-    "line": "12 PTS · 1 REB · 2 AST",
-    "secondary": "20 MIN · 1 STL · 0 BLK",
-    "url": "https://nevadawolfpack.com/sports/mens-basketball/stats/2026-27/sam-houston/boxscore/14230"
+    "label": "2026-12-20",
+    "matchup": "vs Loyola Chicago Ramblers",
+    "line": "2 PTS · 1 REB · 1 AST",
+    "secondary": "15 MIN · 0 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911236"
    },
    "log": [
+    {
+     "date": "2026-12-20",
+     "opp": "Loyola Chicago Ramblers",
+     "pts": "2",
+     "reb": "1",
+     "ast": "1",
+     "min": "15",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911236"
+    },
+    {
+     "date": "2026-12-18",
+     "opp": "Colorado State Rams",
+     "pts": "23",
+     "reb": "4",
+     "ast": "3",
+     "min": "23",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911463"
+    },
     {
      "date": "2026-12-12",
      "opp": "Sam Houston Bearkats",
@@ -315,19 +369,46 @@
    "school": "Vermont",
    "meta": "G · 6′5″ · Jr.",
    "group": "Guards",
-   "season": "2026-27 season · 14 GP",
-   "ppg": "16.6",
-   "rpg": "3.4",
-   "apg": "4.2",
-   "secondary": "32.1 MIN · 52.1% FG · 43.0% 3PT",
+   "season": "2026-27 season · 15 GP",
+   "ppg": "16.5",
+   "rpg": "3.3",
+   "apg": "4.3",
+   "secondary": "32.5 MIN · 51.7% FG · 44.7% 3PT",
    "last": {
-    "label": "2026-12-06",
-    "matchup": "at Florida Gators",
-    "line": "7 PTS · 1 REB · 3 AST",
-    "secondary": "26 MIN · 1 STL · 0 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401906776"
+    "label": "2026-12-20",
+    "matchup": "at Robert Morris Colonials",
+    "line": "16 PTS · 2 REB · 5 AST",
+    "secondary": "37 MIN · 2 STL · 1 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920699"
    },
    "log": [
+    {
+     "date": "2026-12-20",
+     "opp": "Robert Morris Colonials",
+     "pts": "16",
+     "reb": "2",
+     "ast": "5",
+     "min": "37",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920699"
+    },
+    {
+     "date": "2026-12-13",
+     "opp": "Northeastern Huskies",
+     "pts": "14",
+     "reb": "2",
+     "ast": "1",
+     "min": "32",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920698"
+    },
+    {
+     "date": "2026-12-10",
+     "opp": "Merrimack Warriors",
+     "pts": "28",
+     "reb": "2",
+     "ast": "6",
+     "min": "38",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920697"
+    },
     {
      "date": "2026-12-06",
      "opp": "Florida Gators",
@@ -450,19 +531,46 @@
    "school": "NIU",
    "meta": "G · 6′5″ · Sr.",
    "group": "Guards",
-   "season": "2026-27 season · 13 GP",
-   "ppg": "16.2",
-   "rpg": "5.9",
-   "apg": "1.2",
-   "secondary": "30.1 MIN · 40.0% FG · 39.6% 3PT",
+   "season": "2026-27 season · 14 GP",
+   "ppg": "16.0",
+   "rpg": "5.6",
+   "apg": "1.1",
+   "secondary": "29.9 MIN · 39.7% FG · 39.6% 3PT",
    "last": {
-    "label": "2026-12-05",
-    "matchup": "vs Milwaukee Panthers",
-    "line": "21 PTS · 8 REB · 1 AST",
-    "secondary": "33 MIN · 0 STL · 1 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401919208"
+    "label": "2026-12-21",
+    "matchup": "at Arizona Wildcats",
+    "line": "14 PTS · 1 REB · 1 AST",
+    "secondary": "25 MIN · 0 STL · 1 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909748"
    },
    "log": [
+    {
+     "date": "2026-12-21",
+     "opp": "Arizona Wildcats",
+     "pts": "14",
+     "reb": "1",
+     "ast": "1",
+     "min": "25",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909748"
+    },
+    {
+     "date": "2026-12-19",
+     "opp": "Eastern Illinois Panthers",
+     "pts": "7",
+     "reb": "2",
+     "ast": "2",
+     "min": "26",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920919"
+    },
+    {
+     "date": "2026-12-12",
+     "opp": "Lindenwood Lions",
+     "pts": "15",
+     "reb": "5",
+     "ast": "0",
+     "min": "30",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920918"
+    },
     {
      "date": "2026-12-05",
      "opp": "Milwaukee Panthers",
@@ -580,19 +688,46 @@
    "school": "UC Riverside",
    "meta": "G · 6' 4\" · Jr.",
    "group": "Guards",
-   "season": "2026-27 season · 7 GP",
-   "ppg": "17.7",
-   "rpg": "2.6",
-   "apg": "2.3",
-   "secondary": "30.6 MIN · 49.4% FG · 32.3% 3PT",
+   "season": "2026-27 season · 10 GP",
+   "ppg": "17.4",
+   "rpg": "2.7",
+   "apg": "2.2",
+   "secondary": "30.9 MIN · 44.5% FG · 34.1% 3PT",
    "last": {
-    "label": "2026-12-05",
-    "matchup": "vs California Baptist Lancers",
-    "line": "19 PTS · 3 REB · 2 AST",
-    "secondary": "38 MIN · 1 STL · 0 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917383"
+    "label": "2026-12-22",
+    "matchup": "at UCLA Bruins",
+    "line": "4 PTS · 2 REB · 0 AST",
+    "secondary": "22 MIN · 0 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926139"
    },
    "log": [
+    {
+     "date": "2026-12-22",
+     "opp": "UCLA Bruins",
+     "pts": "4",
+     "reb": "2",
+     "ast": "0",
+     "min": "22",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926139"
+    },
+    {
+     "date": "2026-12-18",
+     "opp": "Utah Tech Trailblazers",
+     "pts": "25",
+     "reb": "3",
+     "ast": "4",
+     "min": "37",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925946"
+    },
+    {
+     "date": "2026-12-12",
+     "opp": "California Golden Bears",
+     "pts": "21",
+     "reb": "4",
+     "ast": "2",
+     "min": "36",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918061"
+    },
     {
      "date": "2026-12-05",
      "opp": "California Baptist Lancers",
@@ -674,19 +809,55 @@
    "school": "Northern Arizona",
    "meta": "F · 6' 10\" · So.",
    "group": "Forwards",
-   "season": "2026-27 season · 12 GP",
-   "ppg": "7.7",
-   "rpg": "7.5",
-   "apg": "1.4",
-   "secondary": "20.6 MIN · 64.3% FG · 0.0% 3PT",
+   "season": "2026-27 season · 13 GP",
+   "ppg": "7.1",
+   "rpg": "7.3",
+   "apg": "1.3",
+   "secondary": "20.8 MIN · 63.2% FG · 0.0% 3PT",
    "last": {
-    "label": "2026-12-05",
-    "matchup": "vs Montana State Bobcats",
-    "line": "14 PTS · 9 REB · 4 AST",
-    "secondary": "25 MIN · 1 STL · 0 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401913424"
+    "label": "2026-12-21",
+    "matchup": "at Iowa State Cyclones",
+    "line": "0 PTS · 5 REB · 0 AST",
+    "secondary": "24 MIN · 0 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909781"
    },
    "log": [
+    {
+     "date": "2026-12-21",
+     "opp": "Iowa State Cyclones",
+     "pts": "0",
+     "reb": "5",
+     "ast": "0",
+     "min": "24",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909781"
+    },
+    {
+     "date": "2026-12-16",
+     "opp": "West Virginia Mountaineers",
+     "pts": "8",
+     "reb": "12",
+     "ast": "1",
+     "min": "26",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921770"
+    },
+    {
+     "date": "2026-12-14",
+     "opp": "Justice (JUS)",
+     "pts": "15",
+     "reb": "9",
+     "ast": "1",
+     "min": "19",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927869"
+    },
+    {
+     "date": "2026-12-10",
+     "opp": "Nelson American Indian (NAIC)",
+     "pts": "12",
+     "reb": "12",
+     "ast": "1",
+     "min": "20",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927868"
+    },
     {
      "date": "2026-12-05",
      "opp": "Montana State Bobcats",
@@ -786,19 +957,46 @@
    "school": "Chattanooga",
    "meta": "G · 6' 4\" · Jr.",
    "group": "Guards",
-   "season": "2026-27 season · 11 GP",
-   "ppg": "12.2",
-   "rpg": "2.9",
+   "season": "2026-27 season · 14 GP",
+   "ppg": "12.7",
+   "rpg": "3.9",
    "apg": "2.3",
-   "secondary": "29.3 MIN · 49.5% FG · 22.2% 3PT",
+   "secondary": "29.1 MIN · 50.0% FG · 18.2% 3PT",
    "last": {
-    "label": "2026-12-08",
-    "matchup": "vs Point Skyhawks",
-    "line": "6 PTS · 3 REB · 5 AST",
-    "secondary": "18 MIN · 1 STL · 1 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401920980"
+    "label": "2026-12-22",
+    "matchup": "vs Samford Bulldogs",
+    "line": "12 PTS · 7 REB · 2 AST",
+    "secondary": "30 MIN · 1 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911832"
    },
    "log": [
+    {
+     "date": "2026-12-22",
+     "opp": "Samford Bulldogs",
+     "pts": "12",
+     "reb": "7",
+     "ast": "2",
+     "min": "30",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911832"
+    },
+    {
+     "date": "2026-12-19",
+     "opp": "Mercer Bears",
+     "pts": "12",
+     "reb": "5",
+     "ast": "2",
+     "min": "21",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911828"
+    },
+    {
+     "date": "2026-12-16",
+     "opp": "South Carolina State Bulldogs",
+     "pts": "20",
+     "reb": "10",
+     "ast": "3",
+     "min": "34",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920981"
+    },
     {
      "date": "2026-12-08",
      "opp": "Point Skyhawks",
@@ -916,19 +1114,28 @@
    "school": "TCU",
    "meta": "F · 7'0\" · Jr.",
    "group": "Forwards",
-   "season": "2026-27 season · 11 GP",
-   "ppg": "3.5",
-   "rpg": "3.3",
-   "apg": "0.5",
-   "secondary": "11.9 MIN · 72.0% FG · 0.0% 3PT",
+   "season": "2026-27 season · 12 GP",
+   "ppg": "3.3",
+   "rpg": "3.0",
+   "apg": "0.4",
+   "secondary": "10.9 MIN · 72.0% FG · 0.0% 3PT",
    "last": {
-    "label": "2026-12-19",
-    "matchup": "vs. Holy Cross Crusaders",
-    "line": "4 PTS · 3 REB · 1 AST",
-    "secondary": "10 MIN · 0 STL · 0 BLK",
-    "url": "https://gofrogs.com/sports/mens-basketball/stats/2026-27/holy-cross/boxscore/20430"
+    "label": "2026-12-22",
+    "matchup": "vs Houston Christian Huskies",
+    "line": "0 PTS · 0 REB · 0 AST",
+    "secondary": "1 MIN · 0 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919054"
    },
    "log": [
+    {
+     "date": "2026-12-22",
+     "opp": "Houston Christian Huskies",
+     "pts": "0",
+     "reb": "0",
+     "ast": "0",
+     "min": "1",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919054"
+    },
     {
      "date": "2026-12-19",
      "opp": "Holy Cross Crusaders",
@@ -1037,19 +1244,37 @@
    "school": "Iowa State",
    "meta": "G · 5' 11\" · JR",
    "group": "Guards",
-   "season": "2026-27 season · 12 GP",
+   "season": "2026-27 season · 13 GP",
    "ppg": "6.8",
-   "rpg": "1.2",
-   "apg": "1.8",
-   "secondary": "16.6 MIN · 37.5% FG · 14.3% 3PT",
+   "rpg": "1.3",
+   "apg": "1.7",
+   "secondary": "16.4 MIN · 37.7% FG · 16.1% 3PT",
    "last": {
-    "label": "2026-12-13",
-    "matchup": "vs North Carolina Central Eagles",
-    "line": "4 PTS · 1 REB · 3 AST",
-    "secondary": "13 MIN · 1 STL · 0 BLK",
-    "url": "https://cyclones.com/boxscore.aspx?id=18707"
+    "label": "2026-12-21",
+    "matchup": "vs Northern Arizona Lumberjacks",
+    "line": "8 PTS · 2 REB · 0 AST",
+    "secondary": "12 MIN · 1 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909781"
    },
    "log": [
+    {
+     "date": "2026-12-21",
+     "opp": "Northern Arizona Lumberjacks",
+     "pts": "8",
+     "reb": "2",
+     "ast": "0",
+     "min": "12",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909781"
+    },
+    {
+     "date": "2026-12-18",
+     "opp": "Missouri State Bears",
+     "pts": "5",
+     "reb": "1",
+     "ast": "1",
+     "min": "18",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909780"
+    },
     {
      "date": "2026-12-13",
      "opp": "North Carolina Central Eagles",
@@ -1171,7 +1396,7 @@
    "ppg": "2.0",
    "rpg": "1.0",
    "apg": "0.7",
-   "secondary": "5.0 MIN · 75.0% FG · 0.0% 3PT",
+   "secondary": "5.3 MIN · 75.0% FG · 0.0% 3PT",
    "last": {
     "label": "2026-11-22",
     "matchup": "at Texas State Bobcats",
@@ -1225,19 +1450,46 @@
    "school": "UTEP",
    "meta": "G · 6'5\" · So.",
    "group": "Guards",
-   "season": "2026-27 season · 7 GP",
-   "ppg": "15.3",
-   "rpg": "3.6",
-   "apg": "2.6",
-   "secondary": "26.7 MIN · 38.5% FG · 37.3% 3PT",
+   "season": "2026-27 season · 10 GP",
+   "ppg": "15.0",
+   "rpg": "3.2",
+   "apg": "2.5",
+   "secondary": "27.0 MIN · 39.7% FG · 36.6% 3PT",
    "last": {
-    "label": "2026-12-05",
-    "matchup": "vs North Dakota Fighting Hawks",
-    "line": "8 PTS · 4 REB · 4 AST",
-    "secondary": "25 MIN · 1 STL · 0 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911536"
+    "label": "2026-12-21",
+    "matchup": "vs Kent State Golden Flashes",
+    "line": "19 PTS · 1 REB · 2 AST",
+    "secondary": "31 MIN · 3 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401932059"
    },
    "log": [
+    {
+     "date": "2026-12-21",
+     "opp": "Kent State Golden Flashes",
+     "pts": "19",
+     "reb": "1",
+     "ast": "2",
+     "min": "31",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401932059"
+    },
+    {
+     "date": "2026-12-20",
+     "opp": "Howard",
+     "pts": "7",
+     "reb": "3",
+     "ast": "1",
+     "min": "25",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401930158"
+    },
+    {
+     "date": "2026-12-16",
+     "opp": "UT Permian Basin",
+     "pts": "17",
+     "reb": "3",
+     "ast": "4",
+     "min": "27",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401930159"
+    },
     {
      "date": "2026-12-05",
      "opp": "North Dakota Fighting Hawks",
@@ -1319,19 +1571,46 @@
    "school": "FIU",
    "meta": "G · 6' 6\" · Jr.",
    "group": "Guards",
-   "season": "2026-27 season · 12 GP",
-   "ppg": "8.2",
-   "rpg": "3.7",
+   "season": "2026-27 season · 13 GP",
+   "ppg": "8.1",
+   "rpg": "3.8",
    "apg": "0.8",
-   "secondary": "22.8 MIN · 39.0% FG · 35.3% 3PT",
+   "secondary": "22.3 MIN · 37.9% FG · 33.9% 3PT",
    "last": {
-    "label": "2026-12-12",
-    "matchup": "at Xavier Musketeers",
-    "line": "8 PTS · REB, AST unverified",
-    "secondary": "17 MIN · STL, BLK unverified",
-    "url": "https://fiusports.com/news/2026/12/12/cold-first-half-dooms-mens-basketball-in-loss-at-xavier.aspx"
+    "label": "2026-12-21",
+    "matchup": "vs TCJ (full name not shown on ESPN)",
+    "line": "7 PTS · 6 REB · 1 AST",
+    "secondary": "15 MIN · 1 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401932195"
    },
    "log": [
+    {
+     "date": "2026-12-21",
+     "opp": "TCJ (full name not shown on ESPN)",
+     "pts": "7",
+     "reb": "6",
+     "ast": "1",
+     "min": "15",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401932195"
+    },
+    {
+     "date": "2026-12-20",
+     "opp": "Lehigh Mountain Hawks",
+     "pts": "9",
+     "reb": "4",
+     "ast": "0",
+     "min": "22",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926760"
+    },
+    {
+     "date": "2026-12-16",
+     "opp": "UCF Knights",
+     "pts": "12",
+     "reb": "6",
+     "ast": "2",
+     "min": "25",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921758"
+    },
     {
      "date": "2026-12-12",
      "opp": "Xavier Musketeers",
@@ -1440,19 +1719,28 @@
    "school": "Wright State",
    "meta": "G · 6′7″ · Jr.",
    "group": "Guards",
-   "season": "2026-27 season · 4 GP",
-   "ppg": "13.0",
-   "rpg": "3.3",
-   "apg": "1.3",
-   "secondary": "26.3 MIN · 59.3% FG · 53.3% 3PT",
+   "season": "2026-27 season · 7 GP",
+   "ppg": "12.1",
+   "rpg": "3.6",
+   "apg": "1.0",
+   "secondary": "25.6 MIN · 54.2% FG · 46.2% 3PT",
    "last": {
-    "label": "2026-12-19",
-    "matchup": "at Temple Owls",
-    "line": "19 PTS · 6 REB · 1 AST",
-    "secondary": "31 MIN · 0 STL · 0 BLK",
-    "url": "https://wsuraiders.com/sports/mens-basketball/stats/2026-27/temple/boxscore/10655"
+    "label": "2026-12-22",
+    "matchup": "at Miami (OH) RedHawks",
+    "line": "7 PTS · 3 REB · 0 AST",
+    "secondary": "26 MIN · 1 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911064"
    },
    "log": [
+    {
+     "date": "2026-12-22",
+     "opp": "Miami (OH) RedHawks",
+     "pts": "7",
+     "reb": "3",
+     "ast": "0",
+     "min": "26",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911064"
+    },
     {
      "date": "2026-12-19",
      "opp": "Temple Owls",
@@ -1525,19 +1813,46 @@
    "school": "Cal State Bakersfield",
    "meta": "G · 6' 2\" · Jr.",
    "group": "Guards",
-   "season": "2026-27 season · 9 GP",
-   "ppg": "1.6",
-   "rpg": "0.9",
-   "apg": "0.7",
-   "secondary": "10.7 MIN · 40.0% FG · 0.0% 3PT",
+   "season": "2026-27 season · 12 GP",
+   "ppg": "1.2",
+   "rpg": "1.2",
+   "apg": "1.2",
+   "secondary": "10.7 MIN · 33.3% FG · 0.0% 3PT",
    "last": {
-    "label": "2026-12-05",
-    "matchup": "vs Cal State Northridge Matadors",
-    "line": "4 PTS · 0 REB · 1 AST",
-    "secondary": "18 MIN · 2 STL · 0 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917385"
+    "label": "2026-12-22",
+    "matchup": "at San Diego Toreros",
+    "line": "0 PTS · 2 REB · 2 AST",
+    "secondary": "5 MIN · 0 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917584"
    },
    "log": [
+    {
+     "date": "2026-12-22",
+     "opp": "San Diego Toreros",
+     "pts": "0",
+     "reb": "2",
+     "ast": "2",
+     "min": "5",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917584"
+    },
+    {
+     "date": "2026-12-19",
+     "opp": "Loyola Marymount Lions",
+     "pts": "0",
+     "reb": "1",
+     "ast": "2",
+     "min": "7",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917581"
+    },
+    {
+     "date": "2026-12-12",
+     "opp": "Whittier",
+     "pts": "0",
+     "reb": "3",
+     "ast": "4",
+     "min": "20",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920140"
+    },
     {
      "date": "2026-12-05",
      "opp": "Cal State Northridge Matadors",
@@ -1661,19 +1976,46 @@
    "school": "Eastern Michigan",
    "meta": "G · 6' 4\" · Sr.",
    "group": "Guards",
-   "season": "2026-27 season · 9 GP",
-   "ppg": "13.1",
+   "season": "2026-27 season · 12 GP",
+   "ppg": "14.2",
    "rpg": "4.1",
-   "apg": "1.1",
-   "secondary": "26.4 MIN · 43.5% FG · 32.4% 3PT",
+   "apg": "1.4",
+   "secondary": "26.3 MIN · 47.2% FG · 36.6% 3PT",
    "last": {
-    "label": "2026-12-09",
-    "matchup": "at Toledo Rockets",
-    "line": "6 PTS · 0 REB · 1 AST",
-    "secondary": "21 MIN · 0 STL · 0 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401911045"
+    "label": "2026-12-21",
+    "matchup": "vs Grace Christian (GCRU)",
+    "line": "23 PTS · 4 REB · 6 AST",
+    "secondary": "22 MIN · 3 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920950"
    },
    "log": [
+    {
+     "date": "2026-12-21",
+     "opp": "Grace Christian (GCRU)",
+     "pts": "23",
+     "reb": "4",
+     "ast": "6",
+     "min": "22",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920950"
+    },
+    {
+     "date": "2026-12-19",
+     "opp": "Louisville Cardinals",
+     "pts": "8",
+     "reb": "4",
+     "ast": "1",
+     "min": "29",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918954"
+    },
+    {
+     "date": "2026-12-12",
+     "opp": "Central Michigan Chippewas",
+     "pts": "21",
+     "reb": "4",
+     "ast": "0",
+     "min": "26",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911049"
+    },
     {
      "date": "2026-12-09",
      "opp": "Toledo Rockets",
@@ -1773,19 +2115,37 @@
    "school": "Evansville",
    "meta": "G · 6'6\" · Jr.",
    "group": "Guards",
-   "season": "2026-27 season · 11 GP",
-   "ppg": "9.5",
+   "season": "2026-27 season · 13 GP",
+   "ppg": "9.0",
    "rpg": "4.5",
-   "apg": "1.8",
-   "secondary": "28.3 MIN · 36.7% FG · 26.5% 3PT",
+   "apg": "1.6",
+   "secondary": "28.0 MIN · 34.0% FG · 25.0% 3PT",
    "last": {
-    "label": "2026-12-11",
-    "matchup": "vs Brescia Bearcats",
-    "line": "9 PTS · 2 REB · 2 AST",
-    "secondary": "17 MIN · 2 STL · 1 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401927372"
+    "label": "2026-12-22",
+    "matchup": "at Valparaiso Beacons",
+    "line": "2 PTS · 5 REB · 1 AST",
+    "secondary": "28 MIN · 0 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922520"
    },
    "log": [
+    {
+     "date": "2026-12-22",
+     "opp": "Valparaiso Beacons",
+     "pts": "2",
+     "reb": "5",
+     "ast": "1",
+     "min": "28",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922520"
+    },
+    {
+     "date": "2026-12-15",
+     "opp": "Drake Bulldogs",
+     "pts": "5",
+     "reb": "4",
+     "ast": "4",
+     "min": "36",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922511"
+    },
     {
      "date": "2026-12-11",
      "opp": "Brescia Bearcats",
@@ -1903,19 +2263,28 @@
    "school": "San Diego",
    "meta": "G · 6'3\" · Jr.",
    "group": "Guards",
-   "season": "2026-27 season · 11 GP",
-   "ppg": "3.0",
+   "season": "2026-27 season · 12 GP",
+   "ppg": "3.3",
    "rpg": "0.3",
    "apg": "1.0",
-   "secondary": "7.9 MIN · 54.5% FG · 0.0% 3PT",
+   "secondary": "8.7 MIN · 53.6% FG · 0.0% 3PT",
    "last": {
-    "label": "2026-12-20",
-    "matchup": "at Arizona State Sun Devils",
-    "line": "6 PTS · — REB · — AST",
-    "secondary": "— MIN · — STL · — BLK",
-    "url": "https://usdtoreros.com/news/2026/12/21/mens-basketball-toreros-trade-leads-early-fall-78-59-at-arizona-state"
+    "label": "2026-12-22",
+    "matchup": "vs Cal State Bakersfield Roadrunners",
+    "line": "7 PTS · 1 REB · 1 AST",
+    "secondary": "16 MIN · 0 STL · 2 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917584"
    },
    "log": [
+    {
+     "date": "2026-12-22",
+     "opp": "Cal State Bakersfield Roadrunners",
+     "pts": "7",
+     "reb": "1",
+     "ast": "1",
+     "min": "16",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917584"
+    },
     {
      "date": "2026-12-20",
      "opp": "Arizona State Sun Devils",
@@ -2033,19 +2402,46 @@
    "school": "UC San Diego",
    "meta": "F · 6' 10\" · So.",
    "group": "Forwards",
-   "season": "2026-27 season · 11 GP",
-   "ppg": "6.2",
-   "rpg": "3.9",
-   "apg": "0.7",
-   "secondary": "15.6 MIN · 50.9% FG · 8.3% 3PT",
+   "season": "2026-27 season · 12 GP",
+   "ppg": "5.7",
+   "rpg": "3.7",
+   "apg": "0.8",
+   "secondary": "15.3 MIN · 49.1% FG · 7.1% 3PT",
    "last": {
-    "label": "2026-12-05",
-    "matchup": "at UC Irvine Anteaters",
-    "line": "5 PTS · 3 REB · 0 AST",
+    "label": "2026-12-22",
+    "matchup": "at San José State Spartans",
+    "line": "0 PTS · 1 REB · 1 AST",
     "secondary": "12 MIN · 0 STL · 0 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917384"
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911478"
    },
    "log": [
+    {
+     "date": "2026-12-22",
+     "opp": "San José State Spartans",
+     "pts": "0",
+     "reb": "1",
+     "ast": "1",
+     "min": "12",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911478"
+    },
+    {
+     "date": "2026-12-15",
+     "opp": "St. Thomas Tommies",
+     "pts": "9",
+     "reb": "7",
+     "ast": "1",
+     "min": "26",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920375"
+    },
+    {
+     "date": "2026-12-12",
+     "opp": "Stanton (Elks)",
+     "pts": "12",
+     "reb": "5",
+     "ast": "2",
+     "min": "22",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920374"
+    },
     {
      "date": "2026-12-05",
      "opp": "UC Irvine Anteaters",
@@ -2145,19 +2541,55 @@
    "school": "Louisiana Tech",
    "meta": "F · 6' 7\" · Junior",
    "group": "Forwards",
-   "season": "2026-27 season · 11 GP",
-   "ppg": "14.9",
+   "season": "2026-27 season · 15 GP",
+   "ppg": "13.6",
    "rpg": "3.8",
-   "apg": "0.9",
-   "secondary": "30.2 MIN · 39.2% FG · 34.8% 3PT",
+   "apg": "0.7",
+   "secondary": "30.5 MIN · 38.0% FG · 33.1% 3PT",
    "last": {
-    "label": "2026-12-09",
-    "matchup": "vs Arkansas Baptist Buffaloes",
-    "line": "8 PTS · 4 REB · 1 AST",
-    "secondary": "24 MIN · 0 STL · 0 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401928470"
+    "label": "2026-12-22",
+    "matchup": "vs Jackson State",
+    "line": "13 PTS · 4 REB · 0 AST",
+    "secondary": "32 MIN · 0 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921040"
    },
    "log": [
+    {
+     "date": "2026-12-22",
+     "opp": "Jackson State",
+     "pts": "13",
+     "reb": "4",
+     "ast": "0",
+     "min": "32",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921040"
+    },
+    {
+     "date": "2026-12-19",
+     "opp": "App State",
+     "pts": "7",
+     "reb": "1",
+     "ast": "0",
+     "min": "20",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911951"
+    },
+    {
+     "date": "2026-12-16",
+     "opp": "Troy",
+     "pts": "15",
+     "reb": "5",
+     "ast": "0",
+     "min": "38",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911950"
+    },
+    {
+     "date": "2026-12-12",
+     "opp": "Stephen F. Austin",
+     "pts": "5",
+     "reb": "5",
+     "ast": "0",
+     "min": "36",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925091"
+    },
     {
      "date": "2026-12-09",
      "opp": "Arkansas Baptist Buffaloes",
@@ -2275,19 +2707,37 @@
    "school": "Kansas State",
    "meta": "G · 5' 10\" · SO",
    "group": "Guards",
-   "season": "2026-27 season · 12 GP",
-   "ppg": "4.1",
+   "season": "2026-27 season · 13 GP",
+   "ppg": "3.9",
    "rpg": "0.8",
-   "apg": "1.5",
-   "secondary": "13.4 MIN · 36.1% FG · 26.1% 3PT",
+   "apg": "1.4",
+   "secondary": "13.3 MIN · 35.0% FG · 24.0% 3PT",
    "last": {
-    "label": "2026-12-11",
-    "matchup": "vs Wichita State Shockers",
-    "line": "0 PTS · 0 REB · 1 AST",
-    "secondary": "8 MIN · 0 STL · 0 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401909803"
+    "label": "2026-12-21",
+    "matchup": "vs Lindenwood Lions",
+    "line": "2 PTS · 0 REB · 0 AST",
+    "secondary": "14 MIN · 0 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909805"
    },
    "log": [
+    {
+     "date": "2026-12-21",
+     "opp": "Lindenwood Lions",
+     "pts": "2",
+     "reb": "0",
+     "ast": "0",
+     "min": "14",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909805"
+    },
+    {
+     "date": "2026-12-18",
+     "opp": "Little Rock Trojans",
+     "pts": "2",
+     "reb": "0",
+     "ast": "1",
+     "min": "8",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909804"
+    },
     {
      "date": "2026-12-11",
      "opp": "Wichita State Shockers",
@@ -2499,19 +2949,28 @@
    "school": "Belmont",
    "meta": "G · 6'5\" · So.",
    "group": "Guards",
-   "season": "2026-27 season · 13 GP",
-   "ppg": "4.3",
+   "season": "2026-27 season · 14 GP",
+   "ppg": "4.1",
    "rpg": "0.8",
-   "apg": "1.2",
-   "secondary": "16.6 MIN · 45.5% FG · 31.0% 3PT",
+   "apg": "1.1",
+   "secondary": "15.9 MIN · 44.7% FG · 30.0% 3PT",
    "last": {
-    "label": "2026-12-18",
-    "matchup": "at Bradley Braves",
-    "line": "3 PTS · 0 REB · 4 AST",
-    "secondary": "15 MIN · 1 STL · 0 BLK",
-    "url": "https://21sports.com/college-basketball/game/belmont-vs-bradley-dec-18-2026-401922514/"
+    "label": "2026-12-21",
+    "matchup": "at Illinois State Redbirds",
+    "line": "2 PTS · 0 REB · 0 AST",
+    "secondary": "9 MIN · 1 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922517"
    },
    "log": [
+    {
+     "date": "2026-12-21",
+     "opp": "Illinois State Redbirds",
+     "pts": "2",
+     "reb": "0",
+     "ast": "0",
+     "min": "9",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922517"
+    },
     {
      "date": "2026-12-18",
      "opp": "Bradley Braves",
