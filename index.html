@@ -66,7 +66,7 @@ nav a[aria-current]{color:var(--ink);border-color:var(--red)}
  <div class="next" id="nextGame" hidden></div>
 </div></header>
 <nav aria-label="Sections"><div class="wrap">
- <a href="#today">Today</a><a href="#board">Prospects</a><a href="#former">Former Recruits</a><a href="#agents">Agents</a><a href="#calendar">Calendar</a><a href="#itk">In the Know</a><a href="#games">Bradley games</a>
+ <a href="#today">Today</a><a href="#board">Prospects</a><a href="#former">Former Recruits</a><a href="#agents">Agents</a><a href="#calendar">Calendar</a><a href="#portal">Portal Watchers</a><a href="#games">Bradley games</a>
 </div></nav>
 <div class="wrap fresh mute" id="fresh">Loading the board…</div>
 
@@ -186,6 +186,12 @@ tr.done td{color:var(--mute)}
  <div class="panel scroll"><table class="stack" id="gTable"><thead><tr><th>Date</th><th>Opponent</th><th>Time and site</th><th>Pregame scout</th><th>Postgame report</th></tr></thead><tbody></tbody></table></div>
  <p class="sm mute" id="gNote"></p>
  <input type="file" id="gFile" accept="application/pdf" hidden>
+</section>
+
+<section class="view" id="v-portal">
+ <div class="head"><h1>Portal Watchers</h1><span class="mute" id="pwSub"></span></div>
+ <div class="filters"><input type="search" id="pwQ" placeholder="Search player or school" aria-label="Search portal watchers"></div>
+ <div class="panel scroll" style="padding:4px 8px"><table class="stack" id="pwTable"><thead><tr><th>Player</th><th>School</th><th>Pos</th><th>Class</th><th>Notes</th></tr></thead><tbody></tbody></table></div>
 </section>
 
 <section class="view" id="v-itk">
@@ -576,8 +582,17 @@ $('#pdfDl').addEventListener('click',async e=>{
 pdfv.addEventListener('click',e=>{if(e.target===pdfv||e.target.closest('.x')){pdfTok++;pdfv.close()}});
 document.addEventListener('click',e=>{const b=e.target.closest('.pdfb');if(b){e.preventDefault();openPdf(b.dataset.pdf,b.dataset.t)}});
 
+/* ---------- portal watchers ---------- */
+function renderPortal(){
+  const P=(D.portal&&D.portal.players)||[];const q=($('#pwQ').value||'').toLowerCase();
+  const l=P.filter(p=>((p.name||'')+' '+(p.school||'')).toLowerCase().includes(q));
+  $('#pwSub').textContent=P.length?`${l.length} of ${P.length} players`:'';
+  $('#pwTable tbody').innerHTML=l.map(p=>`<tr><td><b>${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a>`:esc(p.name)}</b></td><td>${esc(p.school||'')}</td><td>${esc(p.pos||'')}</td><td>${esc(p.cls||'')}</td><td class="sm">${esc(p.note||'')}</td></tr>`).join('')||`<tr><td colspan="5"><div class="empty">${P.length?'No player matches.':'No names on the list yet.'}</div></td></tr>`;
+}
+$('#pwQ').oninput=renderPortal;
+
 /* ---------- routing ---------- */
-const VIEWS={today:renderToday,board:renderBoard,calendar:renderCal,games:renderGames,itk:renderItk,former:renderFormer,agents:renderAgents};
+const VIEWS={today:renderToday,board:renderBoard,calendar:renderCal,games:renderGames,portal:renderPortal,former:renderFormer,agents:renderAgents};
 function route(){const v=(location.hash||'#today').slice(1);const k=VIEWS[v]?v:'today';
   document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+k));
   document.querySelectorAll('nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+k));VIEWS[k]()}
@@ -605,6 +620,7 @@ seg($('#fSort'),['Recent','Scoring','A–Z'],'fSort',renderFormer);
     files.forEach((f,i)=>D[f]=res[i]);
     try{const r=await fetch('data/photos.json',{cache:'no-cache'});if(r.ok)D.photos=await r.json()}catch{}
     try{const r=await fetch('data/reports.json',{cache:'no-cache'});if(r.ok)D.reports=await r.json()}catch{}
+    try{const r=await fetch('data/portal.json',{cache:'no-cache'});if(r.ok)D.portal=await r.json()}catch{}
   }catch(err){$('#fresh').textContent='Could not load the board data ('+err.message+'). Reload to try again.';return}
   rerender();
   if(BOSS)return;
