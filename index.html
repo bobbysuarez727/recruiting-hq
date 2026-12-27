@@ -191,7 +191,7 @@ tr.done td{color:var(--mute)}
 <section class="view" id="v-portal">
  <div class="head"><h1>Portal Watchers</h1><span class="mute" id="pwSub"></span></div>
  <div class="filters"><input type="search" id="pwQ" placeholder="Search player or school" aria-label="Search portal watchers"></div>
- <div class="panel scroll" style="padding:4px 8px"><table class="stack" id="pwTable"><thead><tr><th>Player</th><th>School</th><th>Pos</th><th>Class</th><th>Notes</th></tr></thead><tbody></tbody></table></div>
+ <div class="panel scroll" style="padding:4px 8px"><table class="stack" id="pwTable"><thead><tr><th>Player</th><th>School</th><th>Pos</th><th>Size</th><th>Year</th><th>Hometown</th><th class="n">GP</th><th class="n">PPG</th><th class="n">RPG</th><th class="n">APG</th><th class="n">FG%</th><th class="n">3PT%</th><th class="n">FT%</th><th>Notes</th></tr></thead><tbody></tbody></table></div>
 </section>
 
 <section class="view" id="v-itk">
@@ -587,7 +587,8 @@ function renderPortal(){
   const P=(D.portal&&D.portal.players)||[];const q=($('#pwQ').value||'').toLowerCase();
   const l=P.filter(p=>((p.name||'')+' '+(p.school||'')).toLowerCase().includes(q));
   $('#pwSub').textContent=P.length?`${l.length} of ${P.length} players`:'';
-  $('#pwTable tbody').innerHTML=l.map(p=>`<tr><td><b>${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a>`:esc(p.name)}</b></td><td>${esc(p.school||'')}</td><td>${esc(p.pos||'')}</td><td>${esc(p.cls||'')}</td><td class="sm">${esc(p.note||'')}</td></tr>`).join('')||`<tr><td colspan="5"><div class="empty">${P.length?'No player matches.':'No names on the list yet.'}</div></td></tr>`;
+  const n=v=>v==null||v===''?'—':esc(String(v)),pc=v=>v==null||v===''?'—':esc(String(v).replace(/%$/,''))+'%';
+  $('#pwTable tbody').innerHTML=l.map(p=>`<tr><td><b>${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a>`:esc(p.name)}</b></td><td>${esc(p.school||'')}</td><td>${esc(p.pos||'')}</td><td>${esc([p.ht,p.wt].filter(Boolean).join(' · '))}</td><td>${esc(p.yr||p.cls||'')}</td><td>${esc(p.hometown||'')}</td><td class="n">${n(p.gp)}</td><td class="n">${n(p.ppg)}</td><td class="n">${n(p.rpg)}</td><td class="n">${n(p.apg)}</td><td class="n">${pc(p.fgp)}</td><td class="n">${pc(p.f3p)}</td><td class="n">${pc(p.ftp)}</td><td class="sm">${esc(p.note||'')}</td></tr>`).join('')||`<tr><td colspan="14"><div class="empty">${P.length?'No player matches.':'No names on the list yet.'}</div></td></tr>`;
 }
 $('#pwQ').oninput=renderPortal;
 
