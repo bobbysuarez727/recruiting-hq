@@ -1,5 +1,5 @@
 {
- "status": "Daily refresh · Dec 29, 5:58 AM CST",
+ "status": "Daily refresh · Dec 30, 5:47 AM CST",
  "players": [
   {
    "name": "Kohen Rowbatham",
@@ -40,10 +40,10 @@
    "group": "Guards",
    "cls": "Fr.",
    "clsSeason": "2026–27",
-   "ppg": 21.5,
-   "rpg": 10.2,
-   "apg": 2.6,
-   "gp": 14,
+   "ppg": 22.0,
+   "rpg": 10.6,
+   "apg": 2.5,
+   "gp": 15,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -71,7 +71,7 @@
    "group": "Guards",
    "cls": "So.",
    "clsSeason": "2026–27",
-   "ppg": 26.7,
+   "ppg": 26.8,
    "rpg": 3.6,
    "apg": 4.1,
    "gp": 12,
@@ -309,10 +309,10 @@
    "group": "Guards",
    "cls": "Fr.",
    "clsSeason": "2026–27",
-   "ppg": 17.1,
-   "rpg": 3.1,
+   "ppg": 17.0,
+   "rpg": 3.4,
    "apg": 3.1,
-   "gp": 14,
+   "gp": 15,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -371,10 +371,10 @@
    "group": "Guards",
    "cls": "So.",
    "clsSeason": "2026–27",
-   "ppg": 19.6,
+   "ppg": 20.4,
    "rpg": 4.1,
    "apg": 2.3,
-   "gp": 13,
+   "gp": 14,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -618,8 +618,8 @@
    "clsSeason": "2026–27",
    "ppg": 16.4,
    "rpg": 3.2,
-   "apg": 3.1,
-   "gp": 12,
+   "apg": 3.4,
+   "gp": 13,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -707,10 +707,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 15.7,
-   "rpg": 3.7,
-   "apg": 1.4,
-   "gp": 13,
+   "ppg": 15.8,
+   "rpg": 3.6,
+   "apg": 1.3,
+   "gp": 14,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -922,10 +922,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 17.5,
-   "rpg": 3.4,
-   "apg": 4.4,
-   "gp": 12,
+   "ppg": 18.0,
+   "rpg": 3.6,
+   "apg": 4.2,
+   "gp": 13,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -984,10 +984,10 @@
    "group": "Guards",
    "cls": "So.",
    "clsSeason": "2026–27",
-   "ppg": 17.6,
-   "rpg": 10.0,
+   "ppg": 17.2,
+   "rpg": 10.3,
    "apg": 1.0,
-   "gp": 11,
+   "gp": 12,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -1199,10 +1199,10 @@
    "group": "Guards",
    "cls": "Fr.",
    "clsSeason": "2026–27",
-   "ppg": 17.3,
-   "rpg": 2.5,
-   "apg": 3.7,
-   "gp": 12,
+   "ppg": 17.4,
+   "rpg": 2.7,
+   "apg": 3.5,
+   "gp": 13,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -1230,10 +1230,10 @@
    "group": "Guards",
    "cls": "Fr.",
    "clsSeason": "2026–27",
-   "ppg": 13.5,
+   "ppg": 13.1,
    "rpg": 4.5,
    "apg": 1.3,
-   "gp": 12,
+   "gp": 13,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -1324,10 +1324,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 16.5,
+   "ppg": 16.8,
    "rpg": 3.3,
-   "apg": 4.3,
-   "gp": 15,
+   "apg": 4.4,
+   "gp": 16,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -1479,10 +1479,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 14.8,
-   "rpg": 3.7,
+   "ppg": 14.1,
+   "rpg": 3.5,
    "apg": 3.8,
-   "gp": 12,
+   "gp": 13,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -1851,10 +1851,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 15.9,
-   "rpg": 7.0,
-   "apg": 1.9,
-   "gp": 12,
+   "ppg": 15.3,
+   "rpg": 6.6,
+   "apg": 1.8,
+   "gp": 13,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -2007,9 +2007,9 @@
    "cls": "Jr.",
    "clsSeason": "2026–27",
    "ppg": 15.2,
-   "rpg": 4.4,
+   "rpg": 4.6,
    "apg": 3.8,
-   "gp": 17,
+   "gp": 18,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -2068,10 +2068,10 @@
    "group": "Guards",
    "cls": "So.",
    "clsSeason": "2026–27",
-   "ppg": 14.1,
+   "ppg": 13.8,
    "rpg": 2.4,
-   "apg": 3.8,
-   "gp": 12,
+   "apg": 3.7,
+   "gp": 13,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -2163,7 +2163,7 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 15.0,
+   "ppg": 14.9,
    "rpg": 8.3,
    "apg": 1.5,
    "gp": 14,
@@ -2195,10 +2195,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 16.2,
+   "ppg": 17.0,
    "rpg": 2.2,
    "apg": 3.2,
-   "gp": 13,
+   "gp": 14,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -2226,10 +2226,10 @@
    "group": "Guards",
    "cls": "So.",
    "clsSeason": "2026–27",
-   "ppg": 15.1,
-   "rpg": 5.3,
-   "apg": 0.8,
-   "gp": 12,
+   "ppg": 14.8,
+   "rpg": 5.2,
+   "apg": 1.2,
+   "gp": 13,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -2257,10 +2257,10 @@
    "group": "Guards",
    "cls": "Fr.",
    "clsSeason": "2026–27",
-   "ppg": 16.2,
-   "rpg": 4.8,
-   "apg": 3.6,
-   "gp": 16,
+   "ppg": 16.6,
+   "rpg": 4.7,
+   "apg": 3.4,
+   "gp": 17,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -2317,10 +2317,10 @@
    "group": "Guards",
    "cls": "So.",
    "clsSeason": "2026–27",
-   "ppg": 13.5,
-   "rpg": 5.8,
-   "apg": 1.8,
-   "gp": 16,
+   "ppg": 13.3,
+   "rpg": 5.6,
+   "apg": 1.7,
+   "gp": 17,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -2348,10 +2348,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 12.7,
-   "rpg": 3.5,
-   "apg": 2.0,
-   "gp": 12,
+   "ppg": 12.8,
+   "rpg": 3.7,
+   "apg": 2.1,
+   "gp": 13,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -2658,10 +2658,10 @@
    "group": "Guards",
    "cls": "Fr.",
    "clsSeason": "2026–27",
-   "ppg": 18.2,
-   "rpg": 6.6,
-   "apg": 2.3,
-   "gp": 14,
+   "ppg": 17.9,
+   "rpg": 6.3,
+   "apg": 2.2,
+   "gp": 15,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -2783,9 +2783,9 @@
    "cls": "Fr.",
    "clsSeason": "2026–27",
    "ppg": 14.9,
-   "rpg": 3.5,
-   "apg": 3.8,
-   "gp": 13,
+   "rpg": 3.4,
+   "apg": 3.9,
+   "gp": 14,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -2844,10 +2844,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 15.1,
-   "rpg": 2.6,
+   "ppg": 14.9,
+   "rpg": 2.8,
    "apg": 2.4,
-   "gp": 15,
+   "gp": 16,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -2875,10 +2875,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 12.3,
-   "rpg": 4.8,
+   "ppg": 12.2,
+   "rpg": 5.0,
    "apg": 2.5,
-   "gp": 11,
+   "gp": 12,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -3028,10 +3028,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 16.1,
+   "ppg": 15.8,
    "rpg": 4.8,
-   "apg": 7.3,
-   "gp": 14,
+   "apg": 6.9,
+   "gp": 15,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -3152,10 +3152,10 @@
    "group": "Guards",
    "cls": "So.",
    "clsSeason": "2026–27",
-   "ppg": 11.9,
-   "rpg": 4.9,
+   "ppg": 11.5,
+   "rpg": 4.8,
    "apg": 1.4,
-   "gp": 15,
+   "gp": 16,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -3183,10 +3183,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 15.9,
-   "rpg": 2.9,
-   "apg": 4.1,
-   "gp": 14,
+   "ppg": 15.0,
+   "rpg": 2.7,
+   "apg": 3.9,
+   "gp": 15,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -3338,10 +3338,10 @@
    "group": "Guards",
    "cls": "So.",
    "clsSeason": "2026–27",
-   "ppg": 13.5,
+   "ppg": 13.4,
    "rpg": 4.4,
-   "apg": 2.1,
-   "gp": 15,
+   "apg": 2.0,
+   "gp": 16,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -3369,10 +3369,10 @@
    "group": "Guards",
    "cls": "So.",
    "clsSeason": "2026–27",
-   "ppg": 12.4,
-   "rpg": 5.4,
-   "apg": 1.4,
-   "gp": 14,
+   "ppg": 12.0,
+   "rpg": 5.1,
+   "apg": 1.3,
+   "gp": 15,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -3400,10 +3400,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 13.7,
-   "rpg": 3.7,
-   "apg": 2.5,
-   "gp": 13,
+   "ppg": 12.9,
+   "rpg": 3.6,
+   "apg": 2.6,
+   "gp": 14,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -3431,10 +3431,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 12.6,
-   "rpg": 3.0,
+   "ppg": 11.8,
+   "rpg": 3.2,
    "apg": 6.8,
-   "gp": 11,
+   "gp": 12,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -3556,10 +3556,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 10.6,
-   "rpg": 1.8,
+   "ppg": 10.5,
+   "rpg": 1.7,
    "apg": 0.9,
-   "gp": 15,
+   "gp": 16,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -3742,10 +3742,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 9.1,
-   "rpg": 2.0,
+   "ppg": 9.8,
+   "rpg": 2.1,
    "apg": 1.7,
-   "gp": 15,
+   "gp": 16,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -3957,10 +3957,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 11.8,
-   "rpg": 3.0,
-   "apg": 1.9,
-   "gp": 16,
+   "ppg": 11.6,
+   "rpg": 2.9,
+   "apg": 1.8,
+   "gp": 17,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -4113,10 +4113,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 9.5,
-   "rpg": 3.0,
-   "apg": 3.2,
-   "gp": 13,
+   "ppg": 9.6,
+   "rpg": 2.8,
+   "apg": 3.1,
+   "gp": 14,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -4392,10 +4392,10 @@
    "group": "Guards",
    "cls": "So.",
    "clsSeason": "2026–27",
-   "ppg": 11.1,
-   "rpg": 2.1,
+   "ppg": 10.6,
+   "rpg": 1.9,
    "apg": 0.8,
-   "gp": 13,
+   "gp": 14,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -4517,7 +4517,7 @@
    "cls": "So.",
    "clsSeason": "2026–27",
    "ppg": 15.4,
-   "rpg": 2.9,
+   "rpg": 2.8,
    "apg": 3.5,
    "gp": 13,
    "statsSeason": "2026-27",
@@ -4548,9 +4548,9 @@
    "cls": "Fr.",
    "clsSeason": "2026–27",
    "ppg": 9.8,
-   "rpg": 2.5,
+   "rpg": 2.4,
    "apg": 2.8,
-   "gp": 15,
+   "gp": 16,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -4580,8 +4580,8 @@
    "clsSeason": "2026–27",
    "ppg": 9.4,
    "rpg": 3.0,
-   "apg": 1.7,
-   "gp": 15,
+   "apg": 1.8,
+   "gp": 16,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -4611,8 +4611,8 @@
    "clsSeason": "2026–27",
    "ppg": 10.5,
    "rpg": 3.1,
-   "apg": 4.9,
-   "gp": 15,
+   "apg": 5.1,
+   "gp": 16,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -4640,10 +4640,10 @@
    "group": "Guards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 8.4,
-   "rpg": 1.9,
-   "apg": 1.6,
-   "gp": 14,
+   "ppg": 8.2,
+   "rpg": 2.1,
+   "apg": 1.5,
+   "gp": 15,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -4764,10 +4764,10 @@
    "group": "Forwards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 17.2,
-   "rpg": 5.2,
+   "ppg": 16.4,
+   "rpg": 5.0,
    "apg": 0.7,
-   "gp": 13,
+   "gp": 14,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -5010,10 +5010,10 @@
    "group": "Forwards",
    "cls": "Fr.",
    "clsSeason": "2026–27",
-   "ppg": 17.3,
-   "rpg": 6.2,
-   "apg": 1.8,
-   "gp": 13,
+   "ppg": 16.9,
+   "rpg": 5.9,
+   "apg": 1.7,
+   "gp": 14,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -5258,10 +5258,10 @@
    "group": "Forwards",
    "cls": "So.",
    "clsSeason": "2026–27",
-   "ppg": 17.0,
-   "rpg": 6.8,
-   "apg": 0.9,
-   "gp": 15,
+   "ppg": 16.4,
+   "rpg": 7.0,
+   "apg": 0.8,
+   "gp": 16,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -5383,10 +5383,10 @@
    "group": "Forwards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 13.2,
-   "rpg": 3.5,
-   "apg": 3.4,
-   "gp": 13,
+   "ppg": 13.4,
+   "rpg": 3.6,
+   "apg": 3.1,
+   "gp": 14,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -5443,10 +5443,10 @@
    "group": "Forwards",
    "cls": "So.",
    "clsSeason": "2026–27",
-   "ppg": 14.0,
-   "rpg": 7.3,
-   "apg": 1.5,
-   "gp": 13,
+   "ppg": 14.9,
+   "rpg": 7.8,
+   "apg": 1.4,
+   "gp": 14,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -5536,10 +5536,10 @@
    "group": "Forwards",
    "cls": "Fr.",
    "clsSeason": "2026–27",
-   "ppg": 13.4,
-   "rpg": 6.2,
+   "ppg": 12.9,
+   "rpg": 6.0,
    "apg": 0.7,
-   "gp": 14,
+   "gp": 15,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -5842,10 +5842,10 @@
    "group": "Forwards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 9.9,
-   "rpg": 6.5,
+   "ppg": 9.5,
+   "rpg": 6.3,
    "apg": 0.9,
-   "gp": 11,
+   "gp": 12,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -6060,10 +6060,10 @@
    "group": "Forwards",
    "cls": "So.",
    "clsSeason": "2026–27",
-   "ppg": 11.9,
+   "ppg": 11.8,
    "rpg": 4.1,
-   "apg": 0.9,
-   "gp": 15,
+   "apg": 1.2,
+   "gp": 16,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -6120,10 +6120,10 @@
    "group": "Forwards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 12.5,
-   "rpg": 6.8,
-   "apg": 1.2,
-   "gp": 15,
+   "ppg": 12.7,
+   "rpg": 6.6,
+   "apg": 1.3,
+   "gp": 16,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -6335,10 +6335,10 @@
    "group": "Forwards",
    "cls": "Jr.",
    "clsSeason": "2026–27",
-   "ppg": 10.1,
-   "rpg": 5.6,
+   "ppg": 9.7,
+   "rpg": 5.5,
    "apg": 1.5,
-   "gp": 14,
+   "gp": 15,
    "statsSeason": "2026-27",
    "links": [
     {
@@ -6460,7 +6460,7 @@
    "cls": "Fr.",
    "clsSeason": "2026–27",
    "ppg": 8.2,
-   "rpg": 6.2,
+   "rpg": 6.3,
    "apg": 1.2,
    "gp": 15,
    "statsSeason": "2026-27",
@@ -6521,10 +6521,10 @@
    "group": "Forwards",
    "cls": "So.",
    "clsSeason": "2026–27",
-   "ppg": 9.6,
-   "rpg": 4.0,
-   "apg": 1.8,
-   "gp": 15,
+   "ppg": 10.1,
+   "rpg": 4.1,
+   "apg": 1.7,
+   "gp": 16,
    "statsSeason": "2026-27",
    "links": [
     {
