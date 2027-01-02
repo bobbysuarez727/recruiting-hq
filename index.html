@@ -67,6 +67,7 @@ nav a[aria-current]{color:var(--ink);border-color:var(--red)}
 </div></header>
 <nav aria-label="Sections"><div class="wrap">
  <a href="#today">Today</a><a href="#board">Prospects</a><a href="#former">Former Recruits</a><a href="#agents">Agents</a><a href="#calendar">Calendar</a><a href="#portal">Portal Watchers</a><a href="#games">Bradley games</a>
+ 
 </div></nav>
 <div class="wrap fresh mute" id="fresh">Loading the board…</div>
 
@@ -247,6 +248,8 @@ details summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--red);m
  <div class="filters"><input type="search" id="aQ" placeholder="Search name or agency" aria-label="Search contacts"></div>
  <div class="panel" id="aList"></div>
 </section>
+
+
 </main>
 
 <style>
@@ -599,6 +602,8 @@ $('#pdfDl').addEventListener('click',async e=>{
 pdfv.addEventListener('click',e=>{if(e.target===pdfv||e.target.closest('.x')){pdfTok++;pdfv.close()}});
 document.addEventListener('click',e=>{const b=e.target.closest('.pdfb');if(b){e.preventDefault();openPdf(b.dataset.pdf,b.dataset.t)}});
 
+
+
 /* ---------- portal watchers ---------- */
 function renderPortal(){
   const P=(D.portal&&D.portal.players)||[];const q=($('#pwQ').value||'').toLowerCase();
@@ -645,6 +650,7 @@ seg($('#fSort'),['Recent','Scoring','A–Z'],'fSort',renderFormer);
     try{const r=await fetch('data/photos.json',{cache:'no-cache'});if(r.ok)D.photos=await r.json()}catch{}
     try{const r=await fetch('data/reports.json',{cache:'no-cache'});if(r.ok)D.reports=await r.json()}catch{}
     try{const r=await fetch('data/portal.json',{cache:'no-cache'});if(r.ok)D.portal=await r.json()}catch{}
+    
   }catch(err){$('#fresh').textContent='Could not load the board data ('+err.message+'). Reload to try again.';return}
   rerender();
   if(BOSS)return;

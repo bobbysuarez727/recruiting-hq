@@ -1,5 +1,5 @@
 {
- "status": "Checked Jan 1, 5:54 AM CST",
+ "status": "Checked Jan 2, 6:05 AM CST",
  "players": [
   {
    "name": "Mason Blazer",
@@ -3111,19 +3111,28 @@
    "school": "Belmont",
    "meta": "G · 6'5\" · So.",
    "group": "Guards",
-   "season": "2026-27 season · 15 GP",
-   "ppg": "4.0",
-   "rpg": "0.8",
+   "season": "2026-27 season · 16 GP",
+   "ppg": "4.1",
+   "rpg": "1.0",
    "apg": "1.1",
-   "secondary": "15.9 MIN · 44.9% FG · 30.0% 3PT",
+   "secondary": "16.6 MIN · 46.2% FG · 33.3% 3PT",
    "last": {
-    "label": "2026-12-29",
-    "matchup": "vs. Northern Iowa Panthers",
-    "line": "2 PTS · 1 REB · 1 AST",
-    "secondary": "15 MIN · 0 STL · 0 BLK",
-    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922524"
+    "label": "2027-01-01",
+    "matchup": "vs. UIC Flames",
+    "line": "6 PTS · 4 REB · 2 AST",
+    "secondary": "28 MIN · 0 STL · 0 BLK",
+    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922527"
    },
    "log": [
+    {
+     "date": "2027-01-01",
+     "opp": "UIC Flames",
+     "pts": "6",
+     "reb": "4",
+     "ast": "2",
+     "min": "28",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922527"
+    },
     {
      "date": "2026-12-29",
      "opp": "Northern Iowa Panthers",
